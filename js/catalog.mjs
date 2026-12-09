@@ -73,7 +73,7 @@ export function parseCatalog(value) {
         !Number.isFinite(game.hours) || game.hours <= 0 ||
         !Number.isInteger(game.cover) || game.cover < 0 || game.cover > 5 ||
         !validList(game.genres, genres) || !validList(game.platforms, platforms) ||
-        !validList(game.experience, experiences) || !validSource(game.sources?.game)) {
+        !validList(game.experience, experiences) || !validSource(game.sources?.game) || !validSource(game.sources?.duration)) {
       throw new Error("Некорректная запись каталога");
     }
     ids.add(game.id);

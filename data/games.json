@@ -22,7 +22,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/413150/",
       "platform": "https://www.igdb.com/search?type=1&q=Stardew%20Valley",
-      "duration": "https://howlongtobeat.com/?q=Stardew%20Valley"
+      "duration": "https://howlongtobeat.com/game/34716"
     },
     "description": "Освой заброшенную ферму, выращивай урожай и знакомься с жителями долины."
   },
@@ -49,7 +49,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1145360/",
       "platform": "https://www.igdb.com/search?type=1&q=Hades",
-      "duration": "https://howlongtobeat.com/?q=Hades"
+      "duration": "https://howlongtobeat.com/game/62941"
     },
     "description": "Загрей пробивается из подземного царства, каждый раз меняя оружие и дары богов."
   },
@@ -67,7 +67,7 @@
       "adventure",
       "puzzle"
     ],
-    "hours": 16,
+    "hours": 17,
     "experience": [
       "explore",
       "story"
@@ -76,7 +76,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/753640/",
       "platform": "https://www.igdb.com/search?type=1&q=Outer%20Wilds",
-      "duration": "https://howlongtobeat.com/?q=Outer%20Wilds"
+      "duration": "https://howlongtobeat.com/game/57527"
     },
     "description": "Исследуй маленькую солнечную систему и разгадай причину повторяющейся временной петли."
   },
@@ -102,7 +102,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/504230/",
       "platform": "https://www.igdb.com/search?type=1&q=Celeste",
-      "duration": "https://howlongtobeat.com/?q=Celeste"
+      "duration": "https://howlongtobeat.com/game/42818"
     },
     "description": "Мэдлин поднимается на гору, где каждый экран проверяет точность прыжков и рывков."
   },
@@ -128,7 +128,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/264710/",
       "platform": "https://www.igdb.com/search?type=1&q=Subnautica",
-      "duration": "https://howlongtobeat.com/?q=Subnautica"
+      "duration": "https://howlongtobeat.com/game/23740"
     },
     "description": "Ныряй за ресурсами, строй подводную базу и расследуй крушение на океанической планете."
   },
@@ -146,7 +146,7 @@
       "rpg",
       "adventure"
     ],
-    "hours": 23,
+    "hours": 24,
     "experience": [
       "story",
       "explore"
@@ -155,7 +155,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/632470/",
       "platform": "https://www.igdb.com/search?type=1&q=Disco%20Elysium%3A%20The%20Final%20Cut",
-      "duration": "https://howlongtobeat.com/?q=Disco%20Elysium%3A%20The%20Final%20Cut"
+      "duration": "https://howlongtobeat.com/game/57335"
     },
     "description": "Детектив расследует убийство в приморском районе и спорит с голосами собственных навыков."
   },
@@ -182,7 +182,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/367520/",
       "platform": "https://www.igdb.com/search?type=1&q=Hollow%20Knight",
-      "duration": "https://howlongtobeat.com/?q=Hollow%20Knight"
+      "duration": "https://howlongtobeat.com/game/26286"
     },
     "description": "Спускайся в руины Халлоунеста, находи новые способности и открывай проходы в знакомых пещерах."
   },
@@ -207,7 +207,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/400/",
       "platform": "https://www.igdb.com/search?type=1&q=Portal",
-      "duration": "https://howlongtobeat.com/?q=Portal"
+      "duration": "https://howlongtobeat.com/game/7230"
     },
     "description": "Соединяй две точки пространства порталами и проходи испытания лаборатории Aperture."
   },
@@ -233,7 +233,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/620/",
       "platform": "https://www.igdb.com/search?type=1&q=Portal%202",
-      "duration": "https://howlongtobeat.com/?q=Portal%202"
+      "duration": "https://howlongtobeat.com/game/7231"
     },
     "description": "Меняй устройство испытательных залов с помощью порталов, света и разноцветных гелей."
   },
@@ -260,7 +260,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1055540/",
       "platform": "https://www.igdb.com/search?type=1&q=A%20Short%20Hike",
-      "duration": "https://howlongtobeat.com/?q=A%20Short%20Hike"
+      "duration": "https://howlongtobeat.com/game/66152"
     },
     "description": "Поднимись на вершину острова, попутно разговаривая с соседями и собирая перья для полёта."
   },
@@ -287,7 +287,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1135690/",
       "platform": "https://www.igdb.com/search?type=1&q=Unpacking",
-      "duration": "https://howlongtobeat.com/?q=Unpacking"
+      "duration": "https://howlongtobeat.com/game/69666"
     },
     "description": "Распаковывай коробки в разных домах и узнавай историю их хозяйки по вещам."
   },
@@ -311,7 +311,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/638230/",
       "platform": "https://www.igdb.com/search?type=1&q=Journey",
-      "duration": "https://howlongtobeat.com/?q=Journey"
+      "duration": "https://howlongtobeat.com/game/4867"
     },
     "description": "Пересекай пустыню к далёкой горе и встречай попутчиков на песчаных тропах."
   },
@@ -337,7 +337,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/383870/",
       "platform": "https://www.igdb.com/search?type=1&q=Firewatch",
-      "duration": "https://howlongtobeat.com/?q=Firewatch"
+      "duration": "https://howlongtobeat.com/game/26806"
     },
     "description": "Пожарный наблюдатель исследует лес Вайоминга и поддерживает связь с коллегой по рации."
   },
@@ -363,7 +363,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/501300/",
       "platform": "https://www.igdb.com/search?type=1&q=What%20Remains%20of%20Edith%20Finch",
-      "duration": "https://howlongtobeat.com/?q=What%20Remains%20of%20Edith%20Finch"
+      "duration": "https://howlongtobeat.com/game/45392"
     },
     "description": "Эдит возвращается в дом семьи Финч и собирает истории родственников по их комнатам."
   },
@@ -390,7 +390,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/683320/",
       "platform": "https://www.igdb.com/search?type=1&q=GRIS",
-      "duration": "https://howlongtobeat.com/?q=GRIS"
+      "duration": "https://howlongtobeat.com/game/62257"
     },
     "description": "Проходи через меняющиеся акварельные пейзажи, открывая новые способы движения."
   },
@@ -417,7 +417,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/2420660/",
       "platform": "https://www.igdb.com/search?type=1&q=Neva",
-      "duration": "https://howlongtobeat.com/?q=Neva"
+      "duration": "https://howlongtobeat.com/game/129246"
     },
     "description": "Альба и волчица проходят через сезоны меняющегося мира, сражаясь с его разрушением."
   },
@@ -444,7 +444,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/972660/",
       "platform": "https://www.igdb.com/search?type=1&q=Spiritfarer",
-      "duration": "https://howlongtobeat.com/?q=Spiritfarer"
+      "duration": "https://howlongtobeat.com/game/68189"
     },
     "description": "Перевози духов на корабле, обустраивай их каюты и помогай завершить незаконченные дела."
   },
@@ -471,7 +471,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/914800/",
       "platform": "https://www.igdb.com/search?type=1&q=Coffee%20Talk",
-      "duration": "https://howlongtobeat.com/?q=Coffee%20Talk"
+      "duration": "https://howlongtobeat.com/game/73219"
     },
     "description": "Готовь напитки в ночном кафе и слушай разговоры жителей альтернативного Сиэтла."
   },
@@ -499,7 +499,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1123450/",
       "platform": "https://www.igdb.com/search?type=1&q=Chicory%3A%20A%20Colorful%20Tale",
-      "duration": "https://howlongtobeat.com/?q=Chicory%3A%20A%20Colorful%20Tale"
+      "duration": "https://howlongtobeat.com/game/71074"
     },
     "description": "Раскрашивай чёрно-белый мир волшебной кистью и решай задачи цветом."
   },
@@ -526,7 +526,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1562430/",
       "platform": "https://www.igdb.com/search?type=1&q=DREDGE",
-      "duration": "https://howlongtobeat.com/?q=DREDGE"
+      "duration": "https://howlongtobeat.com/game/94128"
     },
     "description": "Рыбачь у туманных островов, улучшай лодку и решай, когда безопаснее вернуться в порт."
   },
@@ -537,13 +537,14 @@
     "platforms": [
       "pc",
       "ps",
+      "xbox",
       "switch"
     ],
     "genres": [
       "simulation",
       "adventure"
     ],
-    "hours": 24,
+    "hours": 25,
     "experience": [
       "cozy",
       "explore"
@@ -551,8 +552,8 @@
     "cover": 4,
     "sources": {
       "game": "https://store.steampowered.com/app/1868140/",
-      "platform": "https://www.igdb.com/search?type=1&q=DAVE%20THE%20DIVER",
-      "duration": "https://howlongtobeat.com/?q=DAVE%20THE%20DIVER"
+      "platform": "https://www.xbox.com/en-US/games/store/dave-the-diver/9PC1ZMD65L0T",
+      "duration": "https://howlongtobeat.com/game/115577"
     },
     "description": "Днём добывай рыбу в постоянно меняющейся бухте, вечером подавай её гостям суши-бара."
   },
@@ -578,7 +579,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/2379780/",
       "platform": "https://www.igdb.com/search?type=1&q=Balatro",
-      "duration": "https://howlongtobeat.com/?q=Balatro"
+      "duration": "https://howlongtobeat.com/game/132112"
     },
     "description": "Собирай покерные комбинации и усиливай их джокерами, чтобы пройти цепочку раундов."
   },
@@ -604,7 +605,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/646570/",
       "platform": "https://www.igdb.com/search?type=1&q=Slay%20the%20Spire",
-      "duration": "https://howlongtobeat.com/?q=Slay%20the%20Spire"
+      "duration": "https://howlongtobeat.com/game/51390"
     },
     "description": "Собирай карточную колоду и подбирай порядок атак, защит и эффектов в каждом бою."
   },
@@ -628,7 +629,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/590380/",
       "platform": "https://www.igdb.com/search?type=1&q=Into%20the%20Breach",
-      "duration": "https://howlongtobeat.com/?q=Into%20the%20Breach"
+      "duration": "https://howlongtobeat.com/game/46439"
     },
     "description": "Командуй тремя мехами и используй заранее показанные ходы противника для защиты городов."
   },
@@ -651,7 +652,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/212680/",
       "platform": "https://www.igdb.com/search?type=1&q=FTL%3A%20Faster%20Than%20Light",
-      "duration": "https://howlongtobeat.com/?q=FTL%3A%20Faster%20Than%20Light"
+      "duration": "https://howlongtobeat.com/game/3738"
     },
     "description": "Веди экипаж через сектора галактики, ремонтируя системы корабля прямо во время боёв."
   },
@@ -669,7 +670,7 @@
       "strategy",
       "simulation"
     ],
-    "hours": 22,
+    "hours": 23,
     "experience": [
       "tactics"
     ],
@@ -677,7 +678,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/289070/",
       "platform": "https://www.igdb.com/search?type=1&q=Sid%20Meier%E2%80%99s%20Civilization%20VI",
-      "duration": "https://howlongtobeat.com/?q=Sid%20Meier%E2%80%99s%20Civilization%20VI"
+      "duration": "https://howlongtobeat.com/game/37867"
     },
     "description": "Развивай цивилизацию по эпохам, размещай районы и выбирай путь к победе."
   },
@@ -703,7 +704,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/268500/",
       "platform": "https://www.igdb.com/search?type=1&q=XCOM%202",
-      "duration": "https://howlongtobeat.com/?q=XCOM%202"
+      "duration": "https://howlongtobeat.com/game/28279"
     },
     "description": "Руководи сопротивлением и расставляй бойцов в тактических миссиях с укрытиями."
   },
@@ -720,7 +721,7 @@
       "strategy",
       "rpg"
     ],
-    "hours": 56,
+    "hours": 53,
     "experience": [
       "tactics",
       "story"
@@ -729,7 +730,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1451090/",
       "platform": "https://www.igdb.com/search?type=1&q=Tactics%20Ogre%3A%20Reborn",
-      "duration": "https://howlongtobeat.com/?q=Tactics%20Ogre%3A%20Reborn"
+      "duration": "https://howlongtobeat.com/game/111710"
     },
     "description": "Собери отряд для сражений на многоуровневых картах и принимай решения о судьбе Валерии."
   },
@@ -739,6 +740,8 @@
     "year": 2022,
     "platforms": [
       "pc",
+      "ps",
+      "xbox",
       "switch"
     ],
     "genres": [
@@ -753,8 +756,8 @@
     "cover": 5,
     "sources": {
       "game": "https://store.steampowered.com/app/1850510/",
-      "platform": "https://www.igdb.com/search?type=1&q=TRIANGLE%20STRATEGY",
-      "duration": "https://howlongtobeat.com/?q=TRIANGLE%20STRATEGY"
+      "platform": "https://www.square-enix-games.com/en_US/news/triangle-strategy-xbox-playstation",
+      "duration": "https://howlongtobeat.com/game/88750"
     },
     "description": "Решай судьбу дома Вольффорт голосованием соратников и боями на клетчатых полях."
   },
@@ -777,7 +780,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/736260/",
       "platform": "https://www.igdb.com/search?type=1&q=Baba%20Is%20You",
-      "duration": "https://howlongtobeat.com/?q=Baba%20Is%20You"
+      "duration": "https://howlongtobeat.com/game/52538"
     },
     "description": "Двигай блоки со словами, чтобы переписывать правила уровня и дотянуться до цели."
   },
@@ -803,7 +806,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/210970/",
       "platform": "https://www.igdb.com/search?type=1&q=The%20Witness",
-      "duration": "https://howlongtobeat.com/?q=The%20Witness"
+      "duration": "https://howlongtobeat.com/game/10273"
     },
     "description": "Осматривай остров и выясняй правила панелей с лабиринтами по окружающим подсказкам."
   },
@@ -830,7 +833,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/653530/",
       "platform": "https://www.igdb.com/search?type=1&q=Return%20of%20the%20Obra%20Dinn",
-      "duration": "https://howlongtobeat.com/?q=Return%20of%20the%20Obra%20Dinn"
+      "duration": "https://howlongtobeat.com/game/61882"
     },
     "description": "Страховой следователь восстанавливает судьбы пассажиров и команды вернувшегося судна."
   },
@@ -857,7 +860,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/553420/",
       "platform": "https://www.igdb.com/search?type=1&q=TUNIC",
-      "duration": "https://howlongtobeat.com/?q=TUNIC"
+      "duration": "https://howlongtobeat.com/game/52546"
     },
     "description": "Исследуй земли маленького лиса и собирай страницы руководства, в которых спрятаны секреты."
   },
@@ -883,7 +886,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1057090/",
       "platform": "https://www.igdb.com/search?type=1&q=Ori%20and%20the%20Will%20of%20the%20Wisps",
-      "duration": "https://howlongtobeat.com/?q=Ori%20and%20the%20Will%20of%20the%20Wisps"
+      "duration": "https://howlongtobeat.com/game/46428"
     },
     "description": "Ори ищет совёнка Ку в огромном лесу, открывая новые способы перемещения и боя."
   },
@@ -901,7 +904,7 @@
       "action",
       "platform"
     ],
-    "hours": 15,
+    "hours": 14,
     "experience": [
       "fast",
       "explore"
@@ -910,7 +913,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/588650/",
       "platform": "https://www.igdb.com/search?type=1&q=Dead%20Cells",
-      "duration": "https://howlongtobeat.com/?q=Dead%20Cells"
+      "duration": "https://howlongtobeat.com/game/45727"
     },
     "description": "Беги через меняющиеся подземелья, сочетая оружие и улучшения между попытками."
   },
@@ -936,7 +939,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/268910/",
       "platform": "https://www.igdb.com/search?type=1&q=Cuphead",
-      "duration": "https://howlongtobeat.com/?q=Cuphead"
+      "duration": "https://howlongtobeat.com/game/21680"
     },
     "description": "Сражайся с боссами в рисованных декорациях и учись распознавать смену их атак."
   },
@@ -962,7 +965,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/460950/",
       "platform": "https://www.igdb.com/search?type=1&q=Katana%20ZERO",
-      "duration": "https://howlongtobeat.com/?q=Katana%20ZERO"
+      "duration": "https://howlongtobeat.com/game/33020"
     },
     "description": "Планируй короткие стычки с перемоткой и собирай прошлое героя из фрагментов памяти."
   },
@@ -980,7 +983,7 @@
       "action",
       "platform"
     ],
-    "hours": 12,
+    "hours": 10,
     "experience": [
       "fast"
     ],
@@ -988,7 +991,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1533420/",
       "platform": "https://www.igdb.com/search?type=1&q=Neon%20White",
-      "duration": "https://howlongtobeat.com/?q=Neon%20White"
+      "duration": "https://howlongtobeat.com/game/88760"
     },
     "description": "Используй карты оружия как атаки и специальные прыжки, сокращая маршрут через небесные арены."
   },
@@ -1005,7 +1008,7 @@
     "genres": [
       "action"
     ],
-    "hours": 11,
+    "hours": 12,
     "experience": [
       "fast"
     ],
@@ -1013,7 +1016,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/379720/",
       "platform": "https://www.igdb.com/search?type=1&q=DOOM%20%282016%29",
-      "duration": "https://howlongtobeat.com/?q=DOOM%20%282016%29"
+      "duration": "https://howlongtobeat.com/game/2708"
     },
     "description": "Перемещайся между аренами марсианского комплекса и меняй оружие в ближнем бою."
   },
@@ -1039,7 +1042,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1237970/",
       "platform": "https://www.igdb.com/search?type=1&q=Titanfall%202",
-      "duration": "https://howlongtobeat.com/?q=Titanfall%202"
+      "duration": "https://howlongtobeat.com/game/38000"
     },
     "description": "Пилот Джек Купер и титан BT проходят кампанию с бегом по стенам и боями на мехах."
   },
@@ -1066,7 +1069,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/403640/",
       "platform": "https://www.igdb.com/search?type=1&q=Dishonored%202",
-      "duration": "https://howlongtobeat.com/?q=Dishonored%202"
+      "duration": "https://howlongtobeat.com/game/26731"
     },
     "description": "Выбери Эмили или Корво и пробирайся через Карнаку, используя маршруты, гаджеты и способности."
   },
@@ -1092,7 +1095,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/480490/",
       "platform": "https://www.igdb.com/search?type=1&q=Prey%20%282017%29",
-      "duration": "https://howlongtobeat.com/?q=Prey%20%282017%29"
+      "duration": "https://howlongtobeat.com/game/44590"
     },
     "description": "Исследуй станцию «Талос-1» и находи разные способы пройти отсеки, захваченные тифонами."
   },
@@ -1119,7 +1122,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/870780/",
       "platform": "https://www.igdb.com/search?type=1&q=Control",
-      "duration": "https://howlongtobeat.com/?q=Control"
+      "duration": "https://howlongtobeat.com/game/57507"
     },
     "description": "Джесси исследует меняющееся здание Федерального бюро контроля и осваивает телекинез."
   },
@@ -1145,7 +1148,7 @@
     "sources": {
       "game": "https://www.alanwake.com/",
       "platform": "https://www.igdb.com/search?type=1&q=Alan%20Wake%202",
-      "duration": "https://howlongtobeat.com/?q=Alan%20Wake%202"
+      "duration": "https://howlongtobeat.com/game/101237"
     },
     "description": "Писатель и агент ФБР расследуют связанные с исчезновениями события по разные стороны вымысла."
   },
@@ -1162,7 +1165,7 @@
       "rpg",
       "action"
     ],
-    "hours": 25,
+    "hours": 26,
     "experience": [
       "story",
       "explore",
@@ -1172,7 +1175,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1091500/",
       "platform": "https://www.igdb.com/search?type=1&q=Cyberpunk%202077",
-      "duration": "https://howlongtobeat.com/?q=Cyberpunk%202077"
+      "duration": "https://howlongtobeat.com/game/2127"
     },
     "description": "Наёмник Ви ищет способ выжить в Найт-Сити, выбирая задания, импланты и стиль боя."
   },
@@ -1190,7 +1193,7 @@
       "rpg",
       "adventure"
     ],
-    "hours": 51,
+    "hours": 52,
     "experience": [
       "story",
       "explore"
@@ -1199,7 +1202,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/292030/",
       "platform": "https://www.igdb.com/search?type=1&q=The%20Witcher%203%3A%20Wild%20Hunt",
-      "duration": "https://howlongtobeat.com/?q=The%20Witcher%203%3A%20Wild%20Hunt"
+      "duration": "https://howlongtobeat.com/game/10270"
     },
     "description": "Геральт разыскивает Цири, заключает контракты на чудовищ и принимает решения в местных конфликтах."
   },
@@ -1216,7 +1219,7 @@
       "rpg",
       "strategy"
     ],
-    "hours": 68,
+    "hours": 73,
     "experience": [
       "story",
       "tactics",
@@ -1226,7 +1229,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1086940/",
       "platform": "https://www.igdb.com/search?type=1&q=Baldur%E2%80%99s%20Gate%203",
-      "duration": "https://howlongtobeat.com/?q=Baldur%E2%80%99s%20Gate%203"
+      "duration": "https://howlongtobeat.com/game/68033"
     },
     "description": "Собери отряд, исследуй Фаэрун и решай ситуации диалогами, заклинаниями или пошаговым боем."
   },
@@ -1244,7 +1247,7 @@
       "rpg",
       "strategy"
     ],
-    "hours": 60,
+    "hours": 59,
     "experience": [
       "story",
       "tactics"
@@ -1253,7 +1256,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/435150/",
       "platform": "https://www.igdb.com/search?type=1&q=Divinity%3A%20Original%20Sin%202",
-      "duration": "https://howlongtobeat.com/?q=Divinity%3A%20Original%20Sin%202"
+      "duration": "https://howlongtobeat.com/game/39525"
     },
     "description": "Герои с запретной магией выбираются из плена и используют стихии и окружение в пошаговых боях."
   },
@@ -1279,7 +1282,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1687950/",
       "platform": "https://www.igdb.com/search?type=1&q=Persona%205%20Royal",
-      "duration": "https://howlongtobeat.com/?q=Persona%205%20Royal"
+      "duration": "https://howlongtobeat.com/game/66630"
     },
     "description": "Днём герой учится и строит отношения, а после уроков команда меняет сердца людей в тайных дворцах."
   },
@@ -1296,7 +1299,7 @@
     "genres": [
       "rpg"
     ],
-    "hours": 68,
+    "hours": 67,
     "experience": [
       "story",
       "tactics"
@@ -1305,7 +1308,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1113000/",
       "platform": "https://www.igdb.com/search?type=1&q=Persona%204%20Golden",
-      "duration": "https://howlongtobeat.com/?q=Persona%204%20Golden"
+      "duration": "https://howlongtobeat.com/game/6974"
     },
     "description": "Школьники расследуют происшествия в Инабе и исследуют мир по другую сторону экрана телевизора."
   },
@@ -1330,7 +1333,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/2161700/",
       "platform": "https://www.igdb.com/search?type=1&q=Persona%203%20Reload",
-      "duration": "https://howlongtobeat.com/?q=Persona%203%20Reload"
+      "duration": "https://howlongtobeat.com/game/129805"
     },
     "description": "Днём развивай связи со школьными друзьями, ночью исследуй башню Тартар и сражайся с Тенями."
   },
@@ -1340,13 +1343,14 @@
     "year": 2021,
     "platforms": [
       "pc",
-      "ps"
+      "ps",
+      "xbox"
     ],
     "genres": [
       "rpg",
       "action"
     ],
-    "hours": 34,
+    "hours": 37,
     "experience": [
       "story",
       "fast",
@@ -1355,8 +1359,9 @@
     "cover": 5,
     "sources": {
       "game": "https://store.steampowered.com/app/1462040/",
-      "platform": "https://www.igdb.com/search?type=1&q=Final%20Fantasy%20VII%20Remake%20Intergrade",
-      "duration": "https://howlongtobeat.com/?q=Final%20Fantasy%20VII%20Remake%20Intergrade"
+      "platform": "https://www.xbox.com/en-US/games/store/final-fantasy-vii-remake-intergrade/9nrqvq7zrm7z",
+      "duration": "https://howlongtobeat.com/game/57686",
+      "durationExtra": "https://howlongtobeat.com/game/93443"
     },
     "description": "Клауд присоединяется к сопротивлению в Мидгаре, сочетая атаки в реальном времени и команды отряду."
   },
@@ -1382,7 +1387,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/359870/",
       "platform": "https://www.igdb.com/search?type=1&q=Final%20Fantasy%20X%20HD",
-      "duration": "https://howlongtobeat.com/?q=Final%20Fantasy%20X%20HD"
+      "duration": "https://howlongtobeat.com/game/3525"
     },
     "description": "Тидус сопровождает Юну по Спире и меняет состав команды прямо в пошаговых сражениях."
   },
@@ -1399,7 +1404,7 @@
     "genres": [
       "rpg"
     ],
-    "hours": 61,
+    "hours": 60,
     "experience": [
       "story",
       "tactics",
@@ -1409,7 +1414,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1971650/",
       "platform": "https://www.igdb.com/search?type=1&q=Octopath%20Traveler%20II",
-      "duration": "https://howlongtobeat.com/?q=Octopath%20Traveler%20II"
+      "duration": "https://howlongtobeat.com/game/113582"
     },
     "description": "Пройди восемь личных историй и накапливай очки усиления, чтобы пробивать защиту противников."
   },
@@ -1435,7 +1440,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1244090/",
       "platform": "https://www.igdb.com/search?type=1&q=Sea%20of%20Stars",
-      "duration": "https://howlongtobeat.com/?q=Sea%20of%20Stars"
+      "duration": "https://howlongtobeat.com/game/76454"
     },
     "description": "Два Воина Солнцестояния путешествуют по островам, используя магию светил и своевременные нажатия."
   },
@@ -1452,7 +1457,7 @@
     "genres": [
       "rpg"
     ],
-    "hours": 36,
+    "hours": 35,
     "experience": [
       "story",
       "tactics"
@@ -1461,7 +1466,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1229240/",
       "platform": "https://www.igdb.com/search?type=1&q=Chained%20Echoes",
-      "duration": "https://howlongtobeat.com/?q=Chained%20Echoes"
+      "duration": "https://howlongtobeat.com/game/82601"
     },
     "description": "Путешествуй по континенту Валандис и держи темп пошаговых боёв в пределах шкалы перегрева."
   },
@@ -1485,7 +1490,7 @@
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=The%20Legend%20of%20Zelda%3A%20Breath%20of%20the%20Wild",
-      "duration": "https://howlongtobeat.com/?q=The%20Legend%20of%20Zelda%3A%20Breath%20of%20the%20Wild"
+      "duration": "https://howlongtobeat.com/game/38019"
     },
     "description": "Линк исследует Хайрул, экспериментирует с физикой и восстанавливает воспоминания."
   },
@@ -1509,7 +1514,7 @@
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=The%20Legend%20of%20Zelda%3A%20Tears%20of%20the%20Kingdom",
-      "duration": "https://howlongtobeat.com/?q=The%20Legend%20of%20Zelda%3A%20Tears%20of%20the%20Kingdom"
+      "duration": "https://howlongtobeat.com/game/72589"
     },
     "description": "Путешествуй между небом, поверхностью и подземельями Хайрула, собирая инструменты из найденных предметов."
   },
@@ -1523,7 +1528,7 @@
     "genres": [
       "rpg"
     ],
-    "hours": 61,
+    "hours": 62,
     "experience": [
       "story",
       "explore",
@@ -1533,7 +1538,7 @@
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=Xenoblade%20Chronicles%203",
-      "duration": "https://howlongtobeat.com/?q=Xenoblade%20Chronicles%203"
+      "duration": "https://howlongtobeat.com/game/103825"
     },
     "description": "Отряд из двух враждующих народов путешествует по Айониосу и осваивает совместные боевые классы."
   },
@@ -1557,7 +1562,7 @@
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/fire-emblem-three-houses-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=Fire%20Emblem%3A%20Three%20Houses",
-      "duration": "https://howlongtobeat.com/?q=Fire%20Emblem%3A%20Three%20Houses"
+      "duration": "https://howlongtobeat.com/game/46453"
     },
     "description": "Возглавь один из домов академии, подготовь учеников и командуй ими на клетчатых полях боя."
   },
@@ -1581,7 +1586,7 @@
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/pokemon-legends-arceus-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=Pok%C3%A9mon%20Legends%3A%20Arceus",
-      "duration": "https://howlongtobeat.com/?q=Pok%C3%A9mon%20Legends%3A%20Arceus"
+      "duration": "https://howlongtobeat.com/game/89107"
     },
     "description": "Наблюдай за покемонами региона Хисуи, лови их и заполняй первый местный Покедекс."
   },
@@ -1605,7 +1610,7 @@
     "sources": {
       "game": "https://www.playstation.com/en-us/games/astro-bot/",
       "platform": "https://www.igdb.com/search?type=1&q=Astro%20Bot",
-      "duration": "https://howlongtobeat.com/?q=Astro%20Bot"
+      "duration": "https://howlongtobeat.com/game/151301"
     },
     "description": "Ищи потерявшихся ботов в небольших мирах, осваивая специальные способности робота."
   },
@@ -1630,7 +1635,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1895880/",
       "platform": "https://www.igdb.com/search?type=1&q=Ratchet%20%26%20Clank%3A%20Rift%20Apart",
-      "duration": "https://howlongtobeat.com/?q=Ratchet%20%26%20Clank%3A%20Rift%20Apart"
+      "duration": "https://howlongtobeat.com/game/79776"
     },
     "description": "Рэтчет и Ривет перемещаются между измерениями, используя фантастическое оружие и порталы."
   },
@@ -1655,7 +1660,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/1551360/",
       "platform": "https://www.igdb.com/search?type=1&q=Forza%20Horizon%205",
-      "duration": "https://howlongtobeat.com/?q=Forza%20Horizon%205"
+      "duration": "https://howlongtobeat.com/game/93948"
     },
     "description": "Участвуй в разных гоночных дисциплинах на дорогах и пересечённой местности Мексики."
   },
@@ -1672,7 +1677,7 @@
     "genres": [
       "racing"
     ],
-    "hours": 11,
+    "hours": 16,
     "experience": [
       "fast",
       "cozy"
@@ -1681,7 +1686,7 @@
     "sources": {
       "game": "https://store.steampowered.com/app/550320/",
       "platform": "https://www.igdb.com/search?type=1&q=art%20of%20rally",
-      "duration": "https://howlongtobeat.com/?q=art%20of%20rally"
+      "duration": "https://howlongtobeat.com/game/83381"
     },
     "description": "Веди раллийные машины разных эпох по стилизованным трассам с видом сверху."
   }

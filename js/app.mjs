@@ -256,7 +256,9 @@ function openDetails(game, source, trigger) {
       <dl class="facts"><dt>Платформы</dt><dd>${game.platforms.map(value => platforms[value]).join(" · ")}</dd>
         <dt>Игровой опыт</dt><dd>${game.experience.map(value => experiences[value]).join(" · ")}</dd></dl>
       ${reasonText(currentEntry)}
-      <div class="detail-actions">${saveButton(game, source, true)}<a class="inline-link" href="${escapeHTML(game.sources.game)}" target="_blank" rel="noopener noreferrer">Источник об игре <span aria-label="в новой вкладке">↗</span></a></div>
+      <div class="detail-actions">${saveButton(game, source, true)}<a class="inline-link" href="${escapeHTML(game.sources.game)}" target="_blank" rel="noopener noreferrer">Источник об игре <span aria-label="в новой вкладке">↗</span></a>
+        <a class="inline-link" href="${escapeHTML(game.sources.duration)}" target="_blank" rel="noopener noreferrer">Оценка времени <span aria-label="в новой вкладке">↗</span></a></div>
+      <p class="detail-feedback" role="status"></p>
     </div>`;
   gameDialog.showModal();
   if (currentEntry) track("game_open", { game_id: game.id });
@@ -276,6 +278,7 @@ function updateSaveButtons(game) {
 
 function notify(message) {
   clearTimeout(toastTimer);
+  if (gameDialog.open) gameDialog.querySelector(".detail-feedback").textContent = message;
   toast.textContent = message;
   toast.classList.add("shown");
   toastTimer = setTimeout(() => {
