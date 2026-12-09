@@ -1,0 +1,1688 @@
+[
+  {
+    "id": "stardew-valley",
+    "title": "Stardew Valley",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "simulation",
+      "rpg"
+    ],
+    "hours": 53,
+    "experience": [
+      "cozy",
+      "explore"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/413150/",
+      "platform": "https://www.igdb.com/search?type=1&q=Stardew%20Valley",
+      "duration": "https://howlongtobeat.com/?q=Stardew%20Valley"
+    },
+    "description": "Освой заброшенную ферму, выращивай урожай и знакомься с жителями долины."
+  },
+  {
+    "id": "hades",
+    "title": "Hades",
+    "year": 2020,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "action",
+      "rpg"
+    ],
+    "hours": 23,
+    "experience": [
+      "fast",
+      "story"
+    ],
+    "cover": 1,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1145360/",
+      "platform": "https://www.igdb.com/search?type=1&q=Hades",
+      "duration": "https://howlongtobeat.com/?q=Hades"
+    },
+    "description": "Загрей пробивается из подземного царства, каждый раз меняя оружие и дары богов."
+  },
+  {
+    "id": "outer-wilds",
+    "title": "Outer Wilds",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "puzzle"
+    ],
+    "hours": 16,
+    "experience": [
+      "explore",
+      "story"
+    ],
+    "cover": 2,
+    "sources": {
+      "game": "https://store.steampowered.com/app/753640/",
+      "platform": "https://www.igdb.com/search?type=1&q=Outer%20Wilds",
+      "duration": "https://howlongtobeat.com/?q=Outer%20Wilds"
+    },
+    "description": "Исследуй маленькую солнечную систему и разгадай причину повторяющейся временной петли."
+  },
+  {
+    "id": "celeste",
+    "title": "Celeste",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform"
+    ],
+    "hours": 8,
+    "experience": [
+      "fast",
+      "story"
+    ],
+    "cover": 3,
+    "sources": {
+      "game": "https://store.steampowered.com/app/504230/",
+      "platform": "https://www.igdb.com/search?type=1&q=Celeste",
+      "duration": "https://howlongtobeat.com/?q=Celeste"
+    },
+    "description": "Мэдлин поднимается на гору, где каждый экран проверяет точность прыжков и рывков."
+  },
+  {
+    "id": "subnautica",
+    "title": "Subnautica",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "simulation"
+    ],
+    "hours": 30,
+    "experience": [
+      "explore"
+    ],
+    "cover": 4,
+    "sources": {
+      "game": "https://store.steampowered.com/app/264710/",
+      "platform": "https://www.igdb.com/search?type=1&q=Subnautica",
+      "duration": "https://howlongtobeat.com/?q=Subnautica"
+    },
+    "description": "Ныряй за ресурсами, строй подводную базу и расследуй крушение на океанической планете."
+  },
+  {
+    "id": "disco-elysium",
+    "title": "Disco Elysium: The Final Cut",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg",
+      "adventure"
+    ],
+    "hours": 23,
+    "experience": [
+      "story",
+      "explore"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/632470/",
+      "platform": "https://www.igdb.com/search?type=1&q=Disco%20Elysium%3A%20The%20Final%20Cut",
+      "duration": "https://howlongtobeat.com/?q=Disco%20Elysium%3A%20The%20Final%20Cut"
+    },
+    "description": "Детектив расследует убийство в приморском районе и спорит с голосами собственных навыков."
+  },
+  {
+    "id": "hollow-knight",
+    "title": "Hollow Knight",
+    "year": 2017,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform",
+      "action"
+    ],
+    "hours": 27,
+    "experience": [
+      "explore",
+      "fast"
+    ],
+    "cover": 3,
+    "sources": {
+      "game": "https://store.steampowered.com/app/367520/",
+      "platform": "https://www.igdb.com/search?type=1&q=Hollow%20Knight",
+      "duration": "https://howlongtobeat.com/?q=Hollow%20Knight"
+    },
+    "description": "Спускайся в руины Халлоунеста, находи новые способности и открывай проходы в знакомых пещерах."
+  },
+  {
+    "id": "portal",
+    "title": "Portal",
+    "year": 2007,
+    "platforms": [
+      "pc",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "puzzle"
+    ],
+    "hours": 3,
+    "experience": [
+      "tactics",
+      "story"
+    ],
+    "cover": 4,
+    "sources": {
+      "game": "https://store.steampowered.com/app/400/",
+      "platform": "https://www.igdb.com/search?type=1&q=Portal",
+      "duration": "https://howlongtobeat.com/?q=Portal"
+    },
+    "description": "Соединяй две точки пространства порталами и проходи испытания лаборатории Aperture."
+  },
+  {
+    "id": "portal-2",
+    "title": "Portal 2",
+    "year": 2011,
+    "platforms": [
+      "pc",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "puzzle",
+      "adventure"
+    ],
+    "hours": 9,
+    "experience": [
+      "tactics",
+      "story"
+    ],
+    "cover": 4,
+    "sources": {
+      "game": "https://store.steampowered.com/app/620/",
+      "platform": "https://www.igdb.com/search?type=1&q=Portal%202",
+      "duration": "https://howlongtobeat.com/?q=Portal%202"
+    },
+    "description": "Меняй устройство испытательных залов с помощью порталов, света и разноцветных гелей."
+  },
+  {
+    "id": "a-short-hike",
+    "title": "A Short Hike",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "platform"
+    ],
+    "hours": 2,
+    "experience": [
+      "cozy",
+      "explore"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1055540/",
+      "platform": "https://www.igdb.com/search?type=1&q=A%20Short%20Hike",
+      "duration": "https://howlongtobeat.com/?q=A%20Short%20Hike"
+    },
+    "description": "Поднимись на вершину острова, попутно разговаривая с соседями и собирая перья для полёта."
+  },
+  {
+    "id": "unpacking",
+    "title": "Unpacking",
+    "year": 2021,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "puzzle",
+      "simulation"
+    ],
+    "hours": 4,
+    "experience": [
+      "cozy",
+      "story"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1135690/",
+      "platform": "https://www.igdb.com/search?type=1&q=Unpacking",
+      "duration": "https://howlongtobeat.com/?q=Unpacking"
+    },
+    "description": "Распаковывай коробки в разных домах и узнавай историю их хозяйки по вещам."
+  },
+  {
+    "id": "journey",
+    "title": "Journey",
+    "year": 2012,
+    "platforms": [
+      "pc",
+      "ps"
+    ],
+    "genres": [
+      "adventure"
+    ],
+    "hours": 2,
+    "experience": [
+      "explore",
+      "cozy"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/638230/",
+      "platform": "https://www.igdb.com/search?type=1&q=Journey",
+      "duration": "https://howlongtobeat.com/?q=Journey"
+    },
+    "description": "Пересекай пустыню к далёкой горе и встречай попутчиков на песчаных тропах."
+  },
+  {
+    "id": "firewatch",
+    "title": "Firewatch",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure"
+    ],
+    "hours": 4,
+    "experience": [
+      "story",
+      "explore"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/383870/",
+      "platform": "https://www.igdb.com/search?type=1&q=Firewatch",
+      "duration": "https://howlongtobeat.com/?q=Firewatch"
+    },
+    "description": "Пожарный наблюдатель исследует лес Вайоминга и поддерживает связь с коллегой по рации."
+  },
+  {
+    "id": "what-remains",
+    "title": "What Remains of Edith Finch",
+    "year": 2017,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure"
+    ],
+    "hours": 2,
+    "experience": [
+      "story",
+      "explore"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/501300/",
+      "platform": "https://www.igdb.com/search?type=1&q=What%20Remains%20of%20Edith%20Finch",
+      "duration": "https://howlongtobeat.com/?q=What%20Remains%20of%20Edith%20Finch"
+    },
+    "description": "Эдит возвращается в дом семьи Финч и собирает истории родственников по их комнатам."
+  },
+  {
+    "id": "gris",
+    "title": "GRIS",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform",
+      "adventure"
+    ],
+    "hours": 4,
+    "experience": [
+      "cozy",
+      "story"
+    ],
+    "cover": 3,
+    "sources": {
+      "game": "https://store.steampowered.com/app/683320/",
+      "platform": "https://www.igdb.com/search?type=1&q=GRIS",
+      "duration": "https://howlongtobeat.com/?q=GRIS"
+    },
+    "description": "Проходи через меняющиеся акварельные пейзажи, открывая новые способы движения."
+  },
+  {
+    "id": "neva",
+    "title": "Neva",
+    "year": 2024,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform",
+      "action"
+    ],
+    "hours": 4,
+    "experience": [
+      "story",
+      "fast"
+    ],
+    "cover": 3,
+    "sources": {
+      "game": "https://store.steampowered.com/app/2420660/",
+      "platform": "https://www.igdb.com/search?type=1&q=Neva",
+      "duration": "https://howlongtobeat.com/?q=Neva"
+    },
+    "description": "Альба и волчица проходят через сезоны меняющегося мира, сражаясь с его разрушением."
+  },
+  {
+    "id": "spiritfarer",
+    "title": "Spiritfarer",
+    "year": 2020,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "simulation",
+      "adventure"
+    ],
+    "hours": 25,
+    "experience": [
+      "cozy",
+      "story"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/972660/",
+      "platform": "https://www.igdb.com/search?type=1&q=Spiritfarer",
+      "duration": "https://howlongtobeat.com/?q=Spiritfarer"
+    },
+    "description": "Перевози духов на корабле, обустраивай их каюты и помогай завершить незаконченные дела."
+  },
+  {
+    "id": "coffee-talk",
+    "title": "Coffee Talk",
+    "year": 2020,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "simulation",
+      "adventure"
+    ],
+    "hours": 4,
+    "experience": [
+      "cozy",
+      "story"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/914800/",
+      "platform": "https://www.igdb.com/search?type=1&q=Coffee%20Talk",
+      "duration": "https://howlongtobeat.com/?q=Coffee%20Talk"
+    },
+    "description": "Готовь напитки в ночном кафе и слушай разговоры жителей альтернативного Сиэтла."
+  },
+  {
+    "id": "chicory",
+    "title": "Chicory: A Colorful Tale",
+    "year": 2021,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "puzzle"
+    ],
+    "hours": 9,
+    "experience": [
+      "cozy",
+      "story",
+      "explore"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1123450/",
+      "platform": "https://www.igdb.com/search?type=1&q=Chicory%3A%20A%20Colorful%20Tale",
+      "duration": "https://howlongtobeat.com/?q=Chicory%3A%20A%20Colorful%20Tale"
+    },
+    "description": "Раскрашивай чёрно-белый мир волшебной кистью и решай задачи цветом."
+  },
+  {
+    "id": "dredge",
+    "title": "DREDGE",
+    "year": 2023,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "simulation"
+    ],
+    "hours": 10,
+    "experience": [
+      "explore",
+      "story"
+    ],
+    "cover": 4,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1562430/",
+      "platform": "https://www.igdb.com/search?type=1&q=DREDGE",
+      "duration": "https://howlongtobeat.com/?q=DREDGE"
+    },
+    "description": "Рыбачь у туманных островов, улучшай лодку и решай, когда безопаснее вернуться в порт."
+  },
+  {
+    "id": "dave-the-diver",
+    "title": "DAVE THE DIVER",
+    "year": 2023,
+    "platforms": [
+      "pc",
+      "ps",
+      "switch"
+    ],
+    "genres": [
+      "simulation",
+      "adventure"
+    ],
+    "hours": 24,
+    "experience": [
+      "cozy",
+      "explore"
+    ],
+    "cover": 4,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1868140/",
+      "platform": "https://www.igdb.com/search?type=1&q=DAVE%20THE%20DIVER",
+      "duration": "https://howlongtobeat.com/?q=DAVE%20THE%20DIVER"
+    },
+    "description": "Днём добывай рыбу в постоянно меняющейся бухте, вечером подавай её гостям суши-бара."
+  },
+  {
+    "id": "balatro",
+    "title": "Balatro",
+    "year": 2024,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "strategy",
+      "puzzle"
+    ],
+    "hours": 8,
+    "experience": [
+      "tactics"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/2379780/",
+      "platform": "https://www.igdb.com/search?type=1&q=Balatro",
+      "duration": "https://howlongtobeat.com/?q=Balatro"
+    },
+    "description": "Собирай покерные комбинации и усиливай их джокерами, чтобы пройти цепочку раундов."
+  },
+  {
+    "id": "slay-the-spire",
+    "title": "Slay the Spire",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "strategy",
+      "rpg"
+    ],
+    "hours": 12,
+    "experience": [
+      "tactics"
+    ],
+    "cover": 1,
+    "sources": {
+      "game": "https://store.steampowered.com/app/646570/",
+      "platform": "https://www.igdb.com/search?type=1&q=Slay%20the%20Spire",
+      "duration": "https://howlongtobeat.com/?q=Slay%20the%20Spire"
+    },
+    "description": "Собирай карточную колоду и подбирай порядок атак, защит и эффектов в каждом бою."
+  },
+  {
+    "id": "into-the-breach",
+    "title": "Into the Breach",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "switch"
+    ],
+    "genres": [
+      "strategy",
+      "puzzle"
+    ],
+    "hours": 6,
+    "experience": [
+      "tactics"
+    ],
+    "cover": 2,
+    "sources": {
+      "game": "https://store.steampowered.com/app/590380/",
+      "platform": "https://www.igdb.com/search?type=1&q=Into%20the%20Breach",
+      "duration": "https://howlongtobeat.com/?q=Into%20the%20Breach"
+    },
+    "description": "Командуй тремя мехами и используй заранее показанные ходы противника для защиты городов."
+  },
+  {
+    "id": "ftl",
+    "title": "FTL: Faster Than Light",
+    "year": 2012,
+    "platforms": [
+      "pc"
+    ],
+    "genres": [
+      "strategy",
+      "simulation"
+    ],
+    "hours": 12,
+    "experience": [
+      "tactics"
+    ],
+    "cover": 2,
+    "sources": {
+      "game": "https://store.steampowered.com/app/212680/",
+      "platform": "https://www.igdb.com/search?type=1&q=FTL%3A%20Faster%20Than%20Light",
+      "duration": "https://howlongtobeat.com/?q=FTL%3A%20Faster%20Than%20Light"
+    },
+    "description": "Веди экипаж через сектора галактики, ремонтируя системы корабля прямо во время боёв."
+  },
+  {
+    "id": "civ-vi",
+    "title": "Sid Meier’s Civilization VI",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "strategy",
+      "simulation"
+    ],
+    "hours": 22,
+    "experience": [
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/289070/",
+      "platform": "https://www.igdb.com/search?type=1&q=Sid%20Meier%E2%80%99s%20Civilization%20VI",
+      "duration": "https://howlongtobeat.com/?q=Sid%20Meier%E2%80%99s%20Civilization%20VI"
+    },
+    "description": "Развивай цивилизацию по эпохам, размещай районы и выбирай путь к победе."
+  },
+  {
+    "id": "xcom-2",
+    "title": "XCOM 2",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "strategy",
+      "rpg"
+    ],
+    "hours": 33,
+    "experience": [
+      "tactics"
+    ],
+    "cover": 2,
+    "sources": {
+      "game": "https://store.steampowered.com/app/268500/",
+      "platform": "https://www.igdb.com/search?type=1&q=XCOM%202",
+      "duration": "https://howlongtobeat.com/?q=XCOM%202"
+    },
+    "description": "Руководи сопротивлением и расставляй бойцов в тактических миссиях с укрытиями."
+  },
+  {
+    "id": "tactics-ogre",
+    "title": "Tactics Ogre: Reborn",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "ps",
+      "switch"
+    ],
+    "genres": [
+      "strategy",
+      "rpg"
+    ],
+    "hours": 56,
+    "experience": [
+      "tactics",
+      "story"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1451090/",
+      "platform": "https://www.igdb.com/search?type=1&q=Tactics%20Ogre%3A%20Reborn",
+      "duration": "https://howlongtobeat.com/?q=Tactics%20Ogre%3A%20Reborn"
+    },
+    "description": "Собери отряд для сражений на многоуровневых картах и принимай решения о судьбе Валерии."
+  },
+  {
+    "id": "triangle-strategy",
+    "title": "TRIANGLE STRATEGY",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "switch"
+    ],
+    "genres": [
+      "strategy",
+      "rpg"
+    ],
+    "hours": 34,
+    "experience": [
+      "tactics",
+      "story"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1850510/",
+      "platform": "https://www.igdb.com/search?type=1&q=TRIANGLE%20STRATEGY",
+      "duration": "https://howlongtobeat.com/?q=TRIANGLE%20STRATEGY"
+    },
+    "description": "Решай судьбу дома Вольффорт голосованием соратников и боями на клетчатых полях."
+  },
+  {
+    "id": "baba-is-you",
+    "title": "Baba Is You",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "switch"
+    ],
+    "genres": [
+      "puzzle"
+    ],
+    "hours": 8,
+    "experience": [
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/736260/",
+      "platform": "https://www.igdb.com/search?type=1&q=Baba%20Is%20You",
+      "duration": "https://howlongtobeat.com/?q=Baba%20Is%20You"
+    },
+    "description": "Двигай блоки со словами, чтобы переписывать правила уровня и дотянуться до цели."
+  },
+  {
+    "id": "the-witness",
+    "title": "The Witness",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "puzzle",
+      "adventure"
+    ],
+    "hours": 17,
+    "experience": [
+      "explore",
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/210970/",
+      "platform": "https://www.igdb.com/search?type=1&q=The%20Witness",
+      "duration": "https://howlongtobeat.com/?q=The%20Witness"
+    },
+    "description": "Осматривай остров и выясняй правила панелей с лабиринтами по окружающим подсказкам."
+  },
+  {
+    "id": "obrodinn",
+    "title": "Return of the Obra Dinn",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "puzzle",
+      "adventure"
+    ],
+    "hours": 8,
+    "experience": [
+      "tactics",
+      "story"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/653530/",
+      "platform": "https://www.igdb.com/search?type=1&q=Return%20of%20the%20Obra%20Dinn",
+      "duration": "https://howlongtobeat.com/?q=Return%20of%20the%20Obra%20Dinn"
+    },
+    "description": "Страховой следователь восстанавливает судьбы пассажиров и команды вернувшегося судна."
+  },
+  {
+    "id": "tunic",
+    "title": "TUNIC",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "hours": 12,
+    "experience": [
+      "explore",
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/553420/",
+      "platform": "https://www.igdb.com/search?type=1&q=TUNIC",
+      "duration": "https://howlongtobeat.com/?q=TUNIC"
+    },
+    "description": "Исследуй земли маленького лиса и собирай страницы руководства, в которых спрятаны секреты."
+  },
+  {
+    "id": "ori-will",
+    "title": "Ori and the Will of the Wisps",
+    "year": 2020,
+    "platforms": [
+      "pc",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform",
+      "action"
+    ],
+    "hours": 12,
+    "experience": [
+      "explore",
+      "fast"
+    ],
+    "cover": 3,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1057090/",
+      "platform": "https://www.igdb.com/search?type=1&q=Ori%20and%20the%20Will%20of%20the%20Wisps",
+      "duration": "https://howlongtobeat.com/?q=Ori%20and%20the%20Will%20of%20the%20Wisps"
+    },
+    "description": "Ори ищет совёнка Ку в огромном лесу, открывая новые способы перемещения и боя."
+  },
+  {
+    "id": "deadcells",
+    "title": "Dead Cells",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "action",
+      "platform"
+    ],
+    "hours": 15,
+    "experience": [
+      "fast",
+      "explore"
+    ],
+    "cover": 1,
+    "sources": {
+      "game": "https://store.steampowered.com/app/588650/",
+      "platform": "https://www.igdb.com/search?type=1&q=Dead%20Cells",
+      "duration": "https://howlongtobeat.com/?q=Dead%20Cells"
+    },
+    "description": "Беги через меняющиеся подземелья, сочетая оружие и улучшения между попытками."
+  },
+  {
+    "id": "cuphead",
+    "title": "Cuphead",
+    "year": 2017,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "action",
+      "platform"
+    ],
+    "hours": 11,
+    "experience": [
+      "fast"
+    ],
+    "cover": 1,
+    "sources": {
+      "game": "https://store.steampowered.com/app/268910/",
+      "platform": "https://www.igdb.com/search?type=1&q=Cuphead",
+      "duration": "https://howlongtobeat.com/?q=Cuphead"
+    },
+    "description": "Сражайся с боссами в рисованных декорациях и учись распознавать смену их атак."
+  },
+  {
+    "id": "katana-zero",
+    "title": "Katana ZERO",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "action",
+      "platform"
+    ],
+    "hours": 5,
+    "experience": [
+      "fast",
+      "story"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/460950/",
+      "platform": "https://www.igdb.com/search?type=1&q=Katana%20ZERO",
+      "duration": "https://howlongtobeat.com/?q=Katana%20ZERO"
+    },
+    "description": "Планируй короткие стычки с перемоткой и собирай прошлое героя из фрагментов памяти."
+  },
+  {
+    "id": "neon-white",
+    "title": "Neon White",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "action",
+      "platform"
+    ],
+    "hours": 12,
+    "experience": [
+      "fast"
+    ],
+    "cover": 2,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1533420/",
+      "platform": "https://www.igdb.com/search?type=1&q=Neon%20White",
+      "duration": "https://howlongtobeat.com/?q=Neon%20White"
+    },
+    "description": "Используй карты оружия как атаки и специальные прыжки, сокращая маршрут через небесные арены."
+  },
+  {
+    "id": "doom",
+    "title": "DOOM (2016)",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "action"
+    ],
+    "hours": 11,
+    "experience": [
+      "fast"
+    ],
+    "cover": 1,
+    "sources": {
+      "game": "https://store.steampowered.com/app/379720/",
+      "platform": "https://www.igdb.com/search?type=1&q=DOOM%20%282016%29",
+      "duration": "https://howlongtobeat.com/?q=DOOM%20%282016%29"
+    },
+    "description": "Перемещайся между аренами марсианского комплекса и меняй оружие в ближнем бою."
+  },
+  {
+    "id": "titanfall-2",
+    "title": "Titanfall 2",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "action",
+      "platform"
+    ],
+    "hours": 6,
+    "experience": [
+      "fast",
+      "story"
+    ],
+    "cover": 2,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1237970/",
+      "platform": "https://www.igdb.com/search?type=1&q=Titanfall%202",
+      "duration": "https://howlongtobeat.com/?q=Titanfall%202"
+    },
+    "description": "Пилот Джек Купер и титан BT проходят кампанию с бегом по стенам и боями на мехах."
+  },
+  {
+    "id": "dishonored-2",
+    "title": "Dishonored 2",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "hours": 13,
+    "experience": [
+      "tactics",
+      "explore",
+      "story"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/403640/",
+      "platform": "https://www.igdb.com/search?type=1&q=Dishonored%202",
+      "duration": "https://howlongtobeat.com/?q=Dishonored%202"
+    },
+    "description": "Выбери Эмили или Корво и пробирайся через Карнаку, используя маршруты, гаджеты и способности."
+  },
+  {
+    "id": "prey",
+    "title": "Prey (2017)",
+    "year": 2017,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "hours": 16,
+    "experience": [
+      "explore",
+      "tactics"
+    ],
+    "cover": 2,
+    "sources": {
+      "game": "https://store.steampowered.com/app/480490/",
+      "platform": "https://www.igdb.com/search?type=1&q=Prey%20%282017%29",
+      "duration": "https://howlongtobeat.com/?q=Prey%20%282017%29"
+    },
+    "description": "Исследуй станцию «Талос-1» и находи разные способы пройти отсеки, захваченные тифонами."
+  },
+  {
+    "id": "control",
+    "title": "Control",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "hours": 12,
+    "experience": [
+      "story",
+      "explore",
+      "fast"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/870780/",
+      "platform": "https://www.igdb.com/search?type=1&q=Control",
+      "duration": "https://howlongtobeat.com/?q=Control"
+    },
+    "description": "Джесси исследует меняющееся здание Федерального бюро контроля и осваивает телекинез."
+  },
+  {
+    "id": "alan-wake-2",
+    "title": "Alan Wake 2",
+    "year": 2023,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "hours": 19,
+    "experience": [
+      "story",
+      "explore"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://www.alanwake.com/",
+      "platform": "https://www.igdb.com/search?type=1&q=Alan%20Wake%202",
+      "duration": "https://howlongtobeat.com/?q=Alan%20Wake%202"
+    },
+    "description": "Писатель и агент ФБР расследуют связанные с исчезновениями события по разные стороны вымысла."
+  },
+  {
+    "id": "cyberpunk-2077",
+    "title": "Cyberpunk 2077",
+    "year": 2020,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "rpg",
+      "action"
+    ],
+    "hours": 25,
+    "experience": [
+      "story",
+      "explore",
+      "fast"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1091500/",
+      "platform": "https://www.igdb.com/search?type=1&q=Cyberpunk%202077",
+      "duration": "https://howlongtobeat.com/?q=Cyberpunk%202077"
+    },
+    "description": "Наёмник Ви ищет способ выжить в Найт-Сити, выбирая задания, импланты и стиль боя."
+  },
+  {
+    "id": "witcher-3",
+    "title": "The Witcher 3: Wild Hunt",
+    "year": 2015,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg",
+      "adventure"
+    ],
+    "hours": 51,
+    "experience": [
+      "story",
+      "explore"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/292030/",
+      "platform": "https://www.igdb.com/search?type=1&q=The%20Witcher%203%3A%20Wild%20Hunt",
+      "duration": "https://howlongtobeat.com/?q=The%20Witcher%203%3A%20Wild%20Hunt"
+    },
+    "description": "Геральт разыскивает Цири, заключает контракты на чудовищ и принимает решения в местных конфликтах."
+  },
+  {
+    "id": "baldurs-gate-3",
+    "title": "Baldur’s Gate 3",
+    "year": 2023,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "rpg",
+      "strategy"
+    ],
+    "hours": 68,
+    "experience": [
+      "story",
+      "tactics",
+      "explore"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1086940/",
+      "platform": "https://www.igdb.com/search?type=1&q=Baldur%E2%80%99s%20Gate%203",
+      "duration": "https://howlongtobeat.com/?q=Baldur%E2%80%99s%20Gate%203"
+    },
+    "description": "Собери отряд, исследуй Фаэрун и решай ситуации диалогами, заклинаниями или пошаговым боем."
+  },
+  {
+    "id": "divinity-2",
+    "title": "Divinity: Original Sin 2",
+    "year": 2017,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg",
+      "strategy"
+    ],
+    "hours": 60,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/435150/",
+      "platform": "https://www.igdb.com/search?type=1&q=Divinity%3A%20Original%20Sin%202",
+      "duration": "https://howlongtobeat.com/?q=Divinity%3A%20Original%20Sin%202"
+    },
+    "description": "Герои с запретной магией выбираются из плена и используют стихии и окружение в пошаговых боях."
+  },
+  {
+    "id": "persona-5",
+    "title": "Persona 5 Royal",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 101,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1687950/",
+      "platform": "https://www.igdb.com/search?type=1&q=Persona%205%20Royal",
+      "duration": "https://howlongtobeat.com/?q=Persona%205%20Royal"
+    },
+    "description": "Днём герой учится и строит отношения, а после уроков команда меняет сердца людей в тайных дворцах."
+  },
+  {
+    "id": "persona-4",
+    "title": "Persona 4 Golden",
+    "year": 2012,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 68,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1113000/",
+      "platform": "https://www.igdb.com/search?type=1&q=Persona%204%20Golden",
+      "duration": "https://howlongtobeat.com/?q=Persona%204%20Golden"
+    },
+    "description": "Школьники расследуют происшествия в Инабе и исследуют мир по другую сторону экрана телевизора."
+  },
+  {
+    "id": "persona-3",
+    "title": "Persona 3 Reload",
+    "year": 2024,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 65,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/2161700/",
+      "platform": "https://www.igdb.com/search?type=1&q=Persona%203%20Reload",
+      "duration": "https://howlongtobeat.com/?q=Persona%203%20Reload"
+    },
+    "description": "Днём развивай связи со школьными друзьями, ночью исследуй башню Тартар и сражайся с Тенями."
+  },
+  {
+    "id": "final-fantasy-vii",
+    "title": "Final Fantasy VII Remake Intergrade",
+    "year": 2021,
+    "platforms": [
+      "pc",
+      "ps"
+    ],
+    "genres": [
+      "rpg",
+      "action"
+    ],
+    "hours": 34,
+    "experience": [
+      "story",
+      "fast",
+      "tactics"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1462040/",
+      "platform": "https://www.igdb.com/search?type=1&q=Final%20Fantasy%20VII%20Remake%20Intergrade",
+      "duration": "https://howlongtobeat.com/?q=Final%20Fantasy%20VII%20Remake%20Intergrade"
+    },
+    "description": "Клауд присоединяется к сопротивлению в Мидгаре, сочетая атаки в реальном времени и команды отряду."
+  },
+  {
+    "id": "final-fantasy-x",
+    "title": "Final Fantasy X HD",
+    "year": 2013,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 46,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": 4,
+    "sources": {
+      "game": "https://store.steampowered.com/app/359870/",
+      "platform": "https://www.igdb.com/search?type=1&q=Final%20Fantasy%20X%20HD",
+      "duration": "https://howlongtobeat.com/?q=Final%20Fantasy%20X%20HD"
+    },
+    "description": "Тидус сопровождает Юну по Спире и меняет состав команды прямо в пошаговых сражениях."
+  },
+  {
+    "id": "octopath-2",
+    "title": "Octopath Traveler II",
+    "year": 2023,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 61,
+    "experience": [
+      "story",
+      "tactics",
+      "explore"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1971650/",
+      "platform": "https://www.igdb.com/search?type=1&q=Octopath%20Traveler%20II",
+      "duration": "https://howlongtobeat.com/?q=Octopath%20Traveler%20II"
+    },
+    "description": "Пройди восемь личных историй и накапливай очки усиления, чтобы пробивать защиту противников."
+  },
+  {
+    "id": "sea-of-stars",
+    "title": "Sea of Stars",
+    "year": 2023,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 28,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1244090/",
+      "platform": "https://www.igdb.com/search?type=1&q=Sea%20of%20Stars",
+      "duration": "https://howlongtobeat.com/?q=Sea%20of%20Stars"
+    },
+    "description": "Два Воина Солнцестояния путешествуют по островам, используя магию светил и своевременные нажатия."
+  },
+  {
+    "id": "chained-echoes",
+    "title": "Chained Echoes",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 36,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1229240/",
+      "platform": "https://www.igdb.com/search?type=1&q=Chained%20Echoes",
+      "duration": "https://howlongtobeat.com/?q=Chained%20Echoes"
+    },
+    "description": "Путешествуй по континенту Валандис и держи темп пошаговых боёв в пределах шкалы перегрева."
+  },
+  {
+    "id": "zelda-botw",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "year": 2017,
+    "platforms": [
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "hours": 50,
+    "experience": [
+      "explore",
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/",
+      "platform": "https://www.igdb.com/search?type=1&q=The%20Legend%20of%20Zelda%3A%20Breath%20of%20the%20Wild",
+      "duration": "https://howlongtobeat.com/?q=The%20Legend%20of%20Zelda%3A%20Breath%20of%20the%20Wild"
+    },
+    "description": "Линк исследует Хайрул, экспериментирует с физикой и восстанавливает воспоминания."
+  },
+  {
+    "id": "zelda-totk",
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "year": 2023,
+    "platforms": [
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "hours": 59,
+    "experience": [
+      "explore",
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/",
+      "platform": "https://www.igdb.com/search?type=1&q=The%20Legend%20of%20Zelda%3A%20Tears%20of%20the%20Kingdom",
+      "duration": "https://howlongtobeat.com/?q=The%20Legend%20of%20Zelda%3A%20Tears%20of%20the%20Kingdom"
+    },
+    "description": "Путешествуй между небом, поверхностью и подземельями Хайрула, собирая инструменты из найденных предметов."
+  },
+  {
+    "id": "xenoblade-3",
+    "title": "Xenoblade Chronicles 3",
+    "year": 2022,
+    "platforms": [
+      "switch"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 61,
+    "experience": [
+      "story",
+      "explore",
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-switch/",
+      "platform": "https://www.igdb.com/search?type=1&q=Xenoblade%20Chronicles%203",
+      "duration": "https://howlongtobeat.com/?q=Xenoblade%20Chronicles%203"
+    },
+    "description": "Отряд из двух враждующих народов путешествует по Айониосу и осваивает совместные боевые классы."
+  },
+  {
+    "id": "fire-emblem-3h",
+    "title": "Fire Emblem: Three Houses",
+    "year": 2019,
+    "platforms": [
+      "switch"
+    ],
+    "genres": [
+      "strategy",
+      "rpg"
+    ],
+    "hours": 49,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": 5,
+    "sources": {
+      "game": "https://www.nintendo.com/us/store/products/fire-emblem-three-houses-switch/",
+      "platform": "https://www.igdb.com/search?type=1&q=Fire%20Emblem%3A%20Three%20Houses",
+      "duration": "https://howlongtobeat.com/?q=Fire%20Emblem%3A%20Three%20Houses"
+    },
+    "description": "Возглавь один из домов академии, подготовь учеников и командуй ими на клетчатых полях боя."
+  },
+  {
+    "id": "pokemon-arceus",
+    "title": "Pokémon Legends: Arceus",
+    "year": 2022,
+    "platforms": [
+      "switch"
+    ],
+    "genres": [
+      "rpg",
+      "adventure"
+    ],
+    "hours": 26,
+    "experience": [
+      "explore",
+      "tactics"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://www.nintendo.com/us/store/products/pokemon-legends-arceus-switch/",
+      "platform": "https://www.igdb.com/search?type=1&q=Pok%C3%A9mon%20Legends%3A%20Arceus",
+      "duration": "https://howlongtobeat.com/?q=Pok%C3%A9mon%20Legends%3A%20Arceus"
+    },
+    "description": "Наблюдай за покемонами региона Хисуи, лови их и заполняй первый местный Покедекс."
+  },
+  {
+    "id": "astro-bot",
+    "title": "Astro Bot",
+    "year": 2024,
+    "platforms": [
+      "ps"
+    ],
+    "genres": [
+      "platform",
+      "adventure"
+    ],
+    "hours": 11,
+    "experience": [
+      "cozy",
+      "explore"
+    ],
+    "cover": 2,
+    "sources": {
+      "game": "https://www.playstation.com/en-us/games/astro-bot/",
+      "platform": "https://www.igdb.com/search?type=1&q=Astro%20Bot",
+      "duration": "https://howlongtobeat.com/?q=Astro%20Bot"
+    },
+    "description": "Ищи потерявшихся ботов в небольших мирах, осваивая специальные способности робота."
+  },
+  {
+    "id": "ratchet",
+    "title": "Ratchet & Clank: Rift Apart",
+    "year": 2021,
+    "platforms": [
+      "pc",
+      "ps"
+    ],
+    "genres": [
+      "action",
+      "platform"
+    ],
+    "hours": 11,
+    "experience": [
+      "fast",
+      "story"
+    ],
+    "cover": 2,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1895880/",
+      "platform": "https://www.igdb.com/search?type=1&q=Ratchet%20%26%20Clank%3A%20Rift%20Apart",
+      "duration": "https://howlongtobeat.com/?q=Ratchet%20%26%20Clank%3A%20Rift%20Apart"
+    },
+    "description": "Рэтчет и Ривет перемещаются между измерениями, используя фантастическое оружие и порталы."
+  },
+  {
+    "id": "forza-horizon-5",
+    "title": "Forza Horizon 5",
+    "year": 2021,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "racing"
+    ],
+    "hours": 21,
+    "experience": [
+      "fast",
+      "explore"
+    ],
+    "cover": 0,
+    "sources": {
+      "game": "https://store.steampowered.com/app/1551360/",
+      "platform": "https://www.igdb.com/search?type=1&q=Forza%20Horizon%205",
+      "duration": "https://howlongtobeat.com/?q=Forza%20Horizon%205"
+    },
+    "description": "Участвуй в разных гоночных дисциплинах на дорогах и пересечённой местности Мексики."
+  },
+  {
+    "id": "art-of-rally",
+    "title": "art of rally",
+    "year": 2020,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "racing"
+    ],
+    "hours": 11,
+    "experience": [
+      "fast",
+      "cozy"
+    ],
+    "cover": 3,
+    "sources": {
+      "game": "https://store.steampowered.com/app/550320/",
+      "platform": "https://www.igdb.com/search?type=1&q=art%20of%20rally",
+      "duration": "https://howlongtobeat.com/?q=art%20of%20rally"
+    },
+    "description": "Веди раллийные машины разных эпох по стилизованным трассам с видом сверху."
+  }
+]

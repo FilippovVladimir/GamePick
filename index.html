@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GamePick подбирает видеоигры по платформе, жанрам, игровому опыту и времени прохождения.">
+  <meta name="theme-color" content="#101215">
+  <title>GamePick — найди свою следующую игру</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#/" aria-label="GamePick — главная"><span class="brand-icon" aria-hidden="true">✦</span>GamePick</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#/catalog" data-nav="catalog">Каталог</a>
+        <a href="#/collection" data-nav="collection"><span class="nav-bookmark" aria-hidden="true"></span>Коллекция <span class="collection-count" hidden></span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <p class="initial-loading" role="status">Загружаем GamePick…</p>
+  </main>
+  <noscript><p class="shell">Для подбора и сохранения игр включи JavaScript в браузере.</p></noscript>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>GamePick · учебный проект ИТМО</span>
+      <button type="button" class="text-button" data-action="privacy" hidden>Настройки аналитики</button>
+    </div>
+  </footer>
+  <dialog id="game-dialog" aria-labelledby="game-title"></dialog>
+  <dialog id="privacy-dialog" aria-labelledby="privacy-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
