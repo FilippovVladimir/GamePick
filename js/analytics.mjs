@@ -9,6 +9,7 @@ const journey = [
   "preferences_completed", "recommendations_view", "game_saved"
 ];
 let initialized = false;
+let tag;
 
 export const analyticsAvailable = Number.isSafeInteger(config.metrikaId) && config.metrikaId > 0;
 export const recordsReplay = config.webvisor === true;
@@ -18,13 +19,15 @@ export function startAnalytics() {
   if (!analyticsAvailable || consent() !== true || initialized) return;
   window.ym ||= function (...args) { (window.ym.a ||= []).push(args); };
   window.ym.l ||= Date.now();
-  const script = document.createElement("script");
-  script.async = true;
-  script.src = "https://mc.yandex.ru/metrika/tag.js";
-  document.head.append(script);
+  if (!tag) {
+    tag = document.createElement("script");
+    tag.async = true;
+    tag.src = `https://mc.yandex.ru/metrika/tag.js?id=${config.metrikaId}`;
+    document.head.append(tag);
+  }
   window.ym(config.metrikaId, "init", {
-    webvisor: recordsReplay, trackHash: false, clickmap: false,
-    trackLinks: false, accurateTrackBounce: true, ecommerce: false
+    ssr: true, webvisor: recordsReplay, clickmap: true,
+    trackHash: false, accurateTrackBounce: true
   });
   initialized = true;
 }

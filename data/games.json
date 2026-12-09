@@ -1689,5 +1689,917 @@
       "duration": "https://howlongtobeat.com/game/83381"
     },
     "description": "Ралли показано сверху, поэтому поворот виден заранее. Машины разных эпох отличаются по управлению, а трассы проходят по гравию, асфальту и снегу."
+  },
+  {
+    "id": "limbo",
+    "title": "LIMBO",
+    "year": 2010,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform",
+      "puzzle"
+    ],
+    "hours": 4,
+    "experience": [
+      "explore"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/48000/",
+      "platform": "https://howlongtobeat.com/game/5304",
+      "duration": "https://howlongtobeat.com/game/5304"
+    },
+    "description": "Мальчик ищет сестру в чёрно-белом лесу. Загадки строятся на физике предметов, ловушках и точном выборе момента для прыжка."
+  },
+  {
+    "id": "inside",
+    "title": "INSIDE",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform",
+      "puzzle"
+    ],
+    "hours": 4,
+    "experience": [
+      "story",
+      "explore"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/304430/",
+      "platform": "https://howlongtobeat.com/game/21694",
+      "duration": "https://howlongtobeat.com/game/21694"
+    },
+    "description": "Герой пробирается мимо патрулей через лес и исследовательский комплекс. По пути он учится управлять движениями других людей."
+  },
+  {
+    "id": "little-nightmares",
+    "title": "Little Nightmares",
+    "year": 2017,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "platform"
+    ],
+    "hours": 4,
+    "experience": [
+      "explore"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/424840/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/424840/",
+      "platform": "https://howlongtobeat.com/game/39417",
+      "duration": "https://howlongtobeat.com/game/39417"
+    },
+    "description": "Девочка по имени Шестая пытается выбраться из Чрева. Лучше держаться в тени: большинство его обитателей куда крупнее героини."
+  },
+  {
+    "id": "little-nightmares-2",
+    "title": "Little Nightmares II",
+    "year": 2021,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "platform"
+    ],
+    "hours": 6,
+    "experience": [
+      "explore",
+      "story"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/860510/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/860510/",
+      "platform": "https://howlongtobeat.com/game/69805",
+      "duration": "https://howlongtobeat.com/game/69805"
+    },
+    "description": "Моно и Шестая идут через город, жители которого зависят от телевизионного сигнала. Вдвоём они помогают друг другу миновать препятствия."
+  },
+  {
+    "id": "cocoon",
+    "title": "COCOON",
+    "year": 2023,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "puzzle",
+      "adventure"
+    ],
+    "hours": 5,
+    "experience": [
+      "explore",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497440/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1497440/",
+      "platform": "https://howlongtobeat.com/game/109239",
+      "duration": "https://howlongtobeat.com/game/109239"
+    },
+    "description": "Каждая сфера содержит целый мир. Сферы можно переносить, использовать их способности и вкладывать один мир в другой."
+  },
+  {
+    "id": "stray",
+    "title": "Stray",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "puzzle"
+    ],
+    "hours": 5,
+    "experience": [
+      "explore",
+      "story"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1332010/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1332010/",
+      "platform": "https://howlongtobeat.com/game/79790",
+      "duration": "https://howlongtobeat.com/game/79790"
+    },
+    "description": "Рыжий кот попадает в подземный город роботов. Дрон B-12 переводит разговоры и помогает искать дорогу на поверхность."
+  },
+  {
+    "id": "abzu",
+    "title": "ABZÛ",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure"
+    ],
+    "hours": 2,
+    "experience": [
+      "explore",
+      "cozy"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/384190/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/384190/",
+      "platform": "https://howlongtobeat.com/game/20076",
+      "duration": "https://howlongtobeat.com/game/20076"
+    },
+    "description": "Водолаз плывёт сквозь стаи рыб, посещает затопленные руины и открывает путь в новые районы океана."
+  },
+  {
+    "id": "donut-county",
+    "title": "Donut County",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "puzzle"
+    ],
+    "hours": 2,
+    "experience": [
+      "cozy"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/702670/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/702670/",
+      "platform": "https://howlongtobeat.com/game/51323",
+      "duration": "https://howlongtobeat.com/game/51323"
+    },
+    "description": "Игрок двигает по земле дыру. Чем больше предметов в неё попадает, тем шире она становится и тем крупнее вещи, которые в неё помещаются."
+  },
+  {
+    "id": "untitled-goose-game",
+    "title": "Untitled Goose Game",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "puzzle",
+      "adventure"
+    ],
+    "hours": 3,
+    "experience": [
+      "cozy",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/837470/",
+      "platform": "https://howlongtobeat.com/game/66086",
+      "duration": "https://howlongtobeat.com/game/66086"
+    },
+    "description": "Гусь гуляет по английской деревне и выполняет список мелких пакостей. Чтобы утащить чужую вещь, часто надо сначала отвлечь её хозяина."
+  },
+  {
+    "id": "florence",
+    "title": "Florence",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "puzzle"
+    ],
+    "hours": 1,
+    "experience": [
+      "story",
+      "cozy"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1102130/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1102130/",
+      "platform": "https://howlongtobeat.com/game/53304",
+      "duration": "https://howlongtobeat.com/game/53304"
+    },
+    "description": "Короткая история знакомства Флоренс и Криша. Разговоры и бытовые сцены переданы простыми интерактивными задачами."
+  },
+  {
+    "id": "toem",
+    "title": "TOEM",
+    "year": 2021,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "puzzle"
+    ],
+    "hours": 3,
+    "experience": [
+      "cozy",
+      "explore"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307580/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1307580/",
+      "platform": "https://www.xbox.com/en-us/games/store/toem/9n7zcllr01b3",
+      "duration": "https://howlongtobeat.com/game/86977"
+    },
+    "description": "Путешественник берёт с собой фотоаппарат. Снимки помогают решать просьбы жителей, собирать отметки и открывать следующие остановки."
+  },
+  {
+    "id": "before-your-eyes",
+    "title": "Before Your Eyes",
+    "year": 2021,
+    "platforms": [
+      "pc"
+    ],
+    "genres": [
+      "adventure"
+    ],
+    "hours": 2,
+    "experience": [
+      "story"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1082430/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1082430/",
+      "platform": "https://howlongtobeat.com/game/90830",
+      "duration": "https://howlongtobeat.com/game/90830"
+    },
+    "description": "Перевозчик просит Бенджамина вспомнить свою жизнь. При игре с веб-камерой моргание переводит к следующему воспоминанию. Есть и управление мышью."
+  },
+  {
+    "id": "brothers",
+    "title": "Brothers: A Tale of Two Sons",
+    "year": 2013,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "puzzle"
+    ],
+    "hours": 3,
+    "experience": [
+      "story",
+      "explore"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/225080/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/225080/",
+      "platform": "https://howlongtobeat.com/game/12660",
+      "duration": "https://howlongtobeat.com/game/12660"
+    },
+    "description": "Два брата отправляются за лекарством для отца. Каждый управляется отдельно, и многие препятствия можно преодолеть только вместе."
+  },
+  {
+    "id": "it-takes-two",
+    "title": "It Takes Two",
+    "year": 2021,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "adventure",
+      "platform"
+    ],
+    "hours": 13,
+    "experience": [
+      "tactics",
+      "story"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1426210/",
+      "platform": "https://howlongtobeat.com/game/80199",
+      "duration": "https://howlongtobeat.com/game/80199"
+    },
+    "description": "Коди и Мэй превращаются в кукол и пытаются вернуться домой. Игра рассчитана на двоих: на каждом уровне у двух героев разные способности."
+  },
+  {
+    "id": "unravel-two",
+    "title": "Unravel Two",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform",
+      "puzzle"
+    ],
+    "hours": 5,
+    "experience": [
+      "cozy",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1225570/",
+      "platform": "https://howlongtobeat.com/game/57358",
+      "duration": "https://howlongtobeat.com/game/57358"
+    },
+    "description": "Две фигурки из пряжи связаны нитью. За них можно играть одному или вдвоём, раскачиваясь на нити и помогая друг другу перебраться через разрывы."
+  },
+  {
+    "id": "human-fall-flat",
+    "title": "Human: Fall Flat",
+    "year": 2016,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "puzzle",
+      "platform"
+    ],
+    "hours": 6,
+    "experience": [
+      "cozy",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/477160/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/477160/",
+      "platform": "https://howlongtobeat.com/game/38887",
+      "duration": "https://howlongtobeat.com/game/38887"
+    },
+    "description": "Герой с нарочито неуклюжей физикой карабкается, цепляется за предметы и строит себе путь. Задачи можно решать в одиночку или с друзьями."
+  },
+  {
+    "id": "plague-tale-innocence",
+    "title": "A Plague Tale: Innocence",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "adventure",
+      "puzzle"
+    ],
+    "hours": 11,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/752590/",
+      "platform": "https://howlongtobeat.com/game/65080",
+      "duration": "https://howlongtobeat.com/game/65080"
+    },
+    "description": "Амиция ведёт младшего брата через охваченную эпидемией Францию. Факелы держат крыс на расстоянии, а праща помогает отвлекать стражу."
+  },
+  {
+    "id": "plague-tale-requiem",
+    "title": "A Plague Tale: Requiem",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "hours": 17,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1182900/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1182900/",
+      "platform": "https://howlongtobeat.com/game/93945",
+      "duration": "https://howlongtobeat.com/game/93945"
+    },
+    "description": "Амиция и Гуго ищут остров из его снов. Днём они скрываются от солдат, а когда появляются крысы, безопасный маршрут зависит от света."
+  },
+  {
+    "id": "metro-exodus",
+    "title": "Metro Exodus",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "hours": 16,
+    "experience": [
+      "story",
+      "explore"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/412020/",
+      "platform": "https://howlongtobeat.com/game/46401",
+      "duration": "https://howlongtobeat.com/game/46401"
+    },
+    "description": "Артём с отрядом выезжает из Москвы на поезде. На остановках нужно добывать снаряжение и искать путь через открытые районы, полные опасностей."
+  },
+  {
+    "id": "resident-evil-2",
+    "title": "Resident Evil 2",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "action",
+      "puzzle"
+    ],
+    "hours": 9,
+    "experience": [
+      "tactics",
+      "explore"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/883710/",
+      "platform": "https://howlongtobeat.com/game/57479",
+      "duration": "https://howlongtobeat.com/game/57479"
+    },
+    "description": "Леон и Клэр застревают в Раккун-Сити. Чтобы выбраться из полицейского участка, нужно возвращаться к закрытым дверям и экономить патроны."
+  },
+  {
+    "id": "sifu",
+    "title": "Sifu",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "action"
+    ],
+    "hours": 8,
+    "experience": [
+      "fast",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/2138710/",
+      "platform": "https://howlongtobeat.com/game/89091",
+      "duration": "https://howlongtobeat.com/game/89091"
+    },
+    "description": "Ученик кунг-фу ищет убийц своего наставника. После поражения он стареет, поэтому точные уклонения и знание уровней важнее числа попыток."
+  },
+  {
+    "id": "hi-fi-rush",
+    "title": "Hi-Fi RUSH",
+    "year": 2023,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "action",
+      "platform"
+    ],
+    "hours": 11,
+    "experience": [
+      "fast"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1817230/",
+      "platform": "https://howlongtobeat.com/game/122891",
+      "duration": "https://howlongtobeat.com/game/122891"
+    },
+    "description": "Чай сражается с роботами под музыку. Удары, уклонения и атаки союзников сильнее, когда приходятся на долю такта."
+  },
+  {
+    "id": "sekiro",
+    "title": "Sekiro: Shadows Die Twice",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "hours": 30,
+    "experience": [
+      "fast",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/814380/",
+      "platform": "https://howlongtobeat.com/game/57415",
+      "duration": "https://howlongtobeat.com/game/57415"
+    },
+    "description": "Волк пробирается через крепости и долины с помощью крюка. В поединках приходится вовремя отражать удары, чтобы сломить стойку противника."
+  },
+  {
+    "id": "elden-ring",
+    "title": "Elden Ring",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "rpg",
+      "action"
+    ],
+    "hours": 60,
+    "experience": [
+      "explore",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1245620/",
+      "platform": "https://howlongtobeat.com/game/68151",
+      "duration": "https://howlongtobeat.com/game/68151"
+    },
+    "description": "Междуземье можно исследовать в своём порядке. Если босс пока слишком силён, можно сменить маршрут, найти другое оружие и вернуться позже."
+  },
+  {
+    "id": "armored-core-vi",
+    "title": "ARMORED CORE VI FIRES OF RUBICON",
+    "year": 2023,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "action"
+    ],
+    "hours": 18,
+    "experience": [
+      "fast",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1888160/",
+      "platform": "https://howlongtobeat.com/game/118230",
+      "duration": "https://howlongtobeat.com/game/118230"
+    },
+    "description": "Пилот меха выполняет контракты на Рубиконе. Между заданиями можно перестроить машину под скорость, дальний бой или тяжёлое вооружение."
+  },
+  {
+    "id": "red-dead-redemption-2",
+    "title": "Red Dead Redemption 2",
+    "year": 2018,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "hours": 51,
+    "experience": [
+      "story",
+      "explore"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1174180/",
+      "platform": "https://howlongtobeat.com/game/27100",
+      "duration": "https://howlongtobeat.com/game/27100"
+    },
+    "description": "Артур Морган пытается удержать вместе банду Ван дер Линде. Между сюжетными заданиями можно охотиться, ездить по поселениям и возвращаться в лагерь."
+  },
+  {
+    "id": "mass-effect-legendary",
+    "title": "Mass Effect Legendary Edition",
+    "year": 2021,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "rpg",
+      "action"
+    ],
+    "hours": 61,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1328670/",
+      "platform": "https://howlongtobeat.com/game/84851",
+      "duration": "https://howlongtobeat.com/game/84851"
+    },
+    "description": "Три кампании о капитане Шепарде. Некоторые решения и отношения с командой переходят из одной части в следующую."
+  },
+  {
+    "id": "dragon-quest-xi-s",
+    "title": "DRAGON QUEST XI S: Echoes of an Elusive Age",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 57,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1295510/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1295510/",
+      "platform": "https://howlongtobeat.com/game/69743",
+      "duration": "https://howlongtobeat.com/game/69743"
+    },
+    "description": "Герой путешествует по Эрдрее с отрядом спутников. В этой версии можно переключиться с трёхмерного мира на двухмерный режим."
+  },
+  {
+    "id": "yakuza-like-a-dragon",
+    "title": "Yakuza: Like a Dragon",
+    "year": 2020,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "rpg"
+    ],
+    "hours": 46,
+    "experience": [
+      "story",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1235140/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1235140/",
+      "platform": "https://howlongtobeat.com/game/71931",
+      "duration": "https://howlongtobeat.com/game/71931"
+    },
+    "description": "Итибан Касуга выходит из тюрьмы и собирает новую команду в Йокогаме. У спутников разные профессии и наборы приёмов для пошаговых боёв."
+  },
+  {
+    "id": "a-hat-in-time",
+    "title": "A Hat in Time",
+    "year": 2017,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform",
+      "adventure"
+    ],
+    "hours": 9,
+    "experience": [
+      "explore",
+      "fast"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253230/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/253230/",
+      "platform": "https://howlongtobeat.com/game/130",
+      "duration": "https://howlongtobeat.com/game/130"
+    },
+    "description": "Девочка ищет детали своего корабля в нескольких больших уровнях. Из найденной пряжи можно делать шляпы с новыми способностями."
+  },
+  {
+    "id": "rayman-legends",
+    "title": "Rayman Legends",
+    "year": 2013,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "platform",
+      "action"
+    ],
+    "hours": 10,
+    "experience": [
+      "fast"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242550/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/242550/",
+      "platform": "https://howlongtobeat.com/game/12655",
+      "duration": "https://howlongtobeat.com/game/12655"
+    },
+    "description": "Рэйман проходит рисованные уровни с прыжками и забегами на скорость. На музыкальных этапах повороты и удары привязаны к ритму."
+  },
+  {
+    "id": "dirt-rally-2",
+    "title": "DiRT Rally 2.0",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox"
+    ],
+    "genres": [
+      "racing",
+      "simulation"
+    ],
+    "hours": 13,
+    "experience": [
+      "fast",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690790/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/690790/",
+      "platform": "https://howlongtobeat.com/game/65104",
+      "duration": "https://howlongtobeat.com/game/65104"
+    },
+    "description": "В раллийных заездах важны смена покрытия, подсказки штурмана и состояние машины. На ремонт между спецучастками отведено время."
+  },
+  {
+    "id": "hotshot-racing",
+    "title": "Hotshot Racing",
+    "year": 2020,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "racing",
+      "action"
+    ],
+    "hours": 2,
+    "experience": [
+      "fast"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/609920/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/609920/",
+      "platform": "https://howlongtobeat.com/game/75537",
+      "duration": "https://howlongtobeat.com/game/75537"
+    },
+    "description": "Аркадные гонки на ярких угловатых трассах. Дрифт помогает накопить ускорение, которое можно потратить на выходе из поворота."
+  },
+  {
+    "id": "dorfromantik",
+    "title": "Dorfromantik",
+    "year": 2022,
+    "platforms": [
+      "pc",
+      "ps",
+      "xbox",
+      "switch"
+    ],
+    "genres": [
+      "puzzle",
+      "strategy"
+    ],
+    "hours": 5,
+    "experience": [
+      "cozy",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455840/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1455840/",
+      "platform": "https://www.toukana.com/dorfromantik/presskit",
+      "duration": "https://howlongtobeat.com/game/79440"
+    },
+    "description": "Игрок собирает пейзаж из шестиугольных плиток. Леса, реки и деревни дают очки, когда их края совпадают с соседними участками."
+  },
+  {
+    "id": "mini-motorways",
+    "title": "Mini Motorways",
+    "year": 2019,
+    "platforms": [
+      "pc",
+      "switch"
+    ],
+    "genres": [
+      "strategy",
+      "puzzle"
+    ],
+    "hours": 7,
+    "experience": [
+      "cozy",
+      "tactics"
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1127500/header.jpg",
+    "sources": {
+      "game": "https://store.steampowered.com/app/1127500/",
+      "platform": "https://howlongtobeat.com/game/70788",
+      "duration": "https://howlongtobeat.com/game/70788"
+    },
+    "description": "Город растёт, и дороги нужно менять по мере появления новых домов и магазинов. Развязки, мосты и светофоры выдаются ограниченными порциями."
   }
 ]

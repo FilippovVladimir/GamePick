@@ -33,7 +33,7 @@ test("ранжирование учитывает жанр, опыт и врем
 
 test("ранжирование даёт пустой результат и детерминированно разрешает равенство", () => {
   assert.deepEqual(recommend(games, { platforms: ["switch"], genres: ["racing"], duration: "any" })
-    .map(entry => entry.game.id), ["art-of-rally"]);
+    .map(entry => entry.game.id), ["hotshot-racing", "art-of-rally"]);
   const filtered = recommend([games.find(game => game.id === "astro-bot")], { platforms: ["ps"], genres: ["strategy"] });
   assert.deepEqual(filtered, []);
   const same = games.slice(0, 3).map(game => ({ ...game, hours: 10 })).reverse();
@@ -49,4 +49,19 @@ test("границы длительности и нормализация уст
 test("каталог сочетает поиск, жанр и платформу", () => {
   assert.deepEqual(filterCatalog(games, { query: "  OUTER  ", genre: "adventure", platform: "switch" }).map(game => game.id), ["outer-wilds"]);
   assert.deepEqual(filterCatalog(games, { query: "outer", genre: "racing", platform: "switch" }), []);
+});
+
+test("каталог фильтрует длительность и сортирует без изменения исходного порядка", () => {
+  const match = filterCatalog(games, { platform: "switch", genre: "racing", duration: "short", sort: "shortest" });
+  assert.deepEqual(match.map(game => game.id), ["hotshot-racing"]);
+  const demo = [
+    { ...games[0], hours: 20 },
+    { ...games[1], hours: 8 },
+    { ...games[2], hours: 8 },
+    { ...games[3], hours: 21 }
+  ];
+  assert.deepEqual(filterCatalog(demo, { duration: "medium", sort: "shortest" }).map(game => game.hours), [8, 8, 20]);
+  assert.deepEqual(filterCatalog(demo, { sort: "longest" }).map(game => game.hours), [21, 20, 8, 8]);
+  assert.deepEqual(filterCatalog(demo, { sort: "shortest" }).slice(0, 2).map(game => game.id), [demo[1].id, demo[2].id]);
+  assert.deepEqual(demo.map(game => game.hours), [20, 8, 8, 21]);
 });

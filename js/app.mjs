@@ -31,7 +31,8 @@ let visibleResults = [];
 let collection = readCollection();
 let draft = normalizePreferences(readStored(draftKey, readStored(preferencesKey, {})));
 let preferences = normalizePreferences(readStored(preferencesKey, {}));
-const catalogFilters = { query: "", platform: "", genre: "" };
+const defaultCatalogFilters = { query: "", platform: "", genre: "", duration: "", sort: "" };
+const catalogFilters = { ...defaultCatalogFilters };
 let currentDialog = null;
 let toastTimer;
 let catalogRenderTimer;
@@ -205,6 +206,12 @@ function catalog() {
       <label class="field"><span>Название игры</span><input name="query" type="search" class="ym-disable-keys" maxlength="100" placeholder="Например, Outer Wilds" value="${escapeHTML(catalogFilters.query)}"></label>
       ${filterField("platform", "Платформа", "Все платформы", platforms)}
       ${filterField("genre", "Жанр", "Все жанры", genres)}
+      ${filterField("duration", "Длительность", "Любая длительность", {
+        short: durations.short, medium: durations.medium, long: durations.long
+      })}
+      ${filterField("sort", "Сортировка", "По умолчанию", {
+        shortest: "Сначала короткие", longest: "Сначала длинные"
+      })}
     </form>
     <div id="catalog-cards">${catalogCards()}</div>`);
 }
@@ -318,7 +325,7 @@ function showPrivacy() {
   privacyDialog.innerHTML = `<form method="dialog" class="dialog-body">
     <h2 id="privacy-title">Настройки аналитики</h2>
     <p>С твоего разрешения Яндекс.Метрика запишет технические сведения о визите и действия при подборе игры. Это помогает понять, где интерфейс затрудняет выбор. Предпочтения и коллекция хранятся в этом браузере.</p>
-    ${recordsReplay ? "<p>Включён Вебвизор. Он может записать отображаемые страницы, движения указателя и прокрутку. Введённый запрос в каталоге скрывается от записи.</p>" : ""}
+    ${recordsReplay ? "<p>Включён Вебвизор. Он может записать отображаемые страницы, клики, движения указателя и прокрутку. Введённый запрос в каталоге скрывается от записи.</p>" : ""}
     <p>Согласие можно изменить здесь. <a class="inline-link" href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика Яндекса</a></p>
     <div class="privacy-actions">
       ${button("Отклонить", "decline", true)}
@@ -364,7 +371,7 @@ document.addEventListener("click", event => {
   }
   if (action === "retry") loadGames();
   if (action === "reset") {
-    Object.assign(catalogFilters, { query: "", genre: "", platform: "" });
+    Object.assign(catalogFilters, defaultCatalogFilters);
     render();
     main.querySelector('[name="query"]')?.focus();
   }

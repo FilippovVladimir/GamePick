@@ -46,8 +46,8 @@ const server = createServer(async (req, res) => {
       records[0].cover = "https://example.invalid/gamepick-cover-test.jpg";
       source = JSON.stringify(records);
     }
-    if (mode === "tracking" && relative === "js/config.mjs") {
-      source = 'export const config = { metrikaId: 12345, webvisor: true };';
+    if (mode !== "tracking" && relative === "js/config.mjs") {
+      source = "export const config = { metrikaId: 0, webvisor: false };";
     }
     res.writeHead(200, { "content-type": types[extname(file)] || "application/octet-stream", "cache-control": "no-store" }).end(source);
   } catch {
@@ -221,25 +221,42 @@ try {
   await js("localStorage.setItem('gamepick.preferences.v1', JSON.stringify({platforms:['switch'], genres:['racing'], duration:'any'}))");
   await navigate("GamePick/?fresh=1#/results");
   await until("document.querySelector('[data-id=art-of-rally]')");
-  assert.equal(await js("document.querySelectorAll('.card').length"), 1);
-  await js("localStorage.setItem('gamepick.preferences.v1', JSON.stringify({platforms:['switch'], genres:['racing'], duration:'any'}))");
+  assert.deepEqual(await js("[...document.querySelectorAll('.card .game-link')].map(button => button.dataset.id)"), ["hotshot-racing", "art-of-rally"]);
   await navigate("GamePick/?fresh=2#/catalog");
-  await until("document.querySelectorAll('main article').length === 65");
+  await until("document.querySelectorAll('main article').length === 100");
   await setFilter("query", "  OUTER ");
   await setFilter("platform", "switch");
   await setFilter("genre", "adventure");
   assert.equal(await js("document.querySelector('.game-link').textContent"), "Outer Wilds");
+  await setFilter("duration", "long");
+  await until("document.querySelector('#catalog-cards').textContent.includes('Игры не найдены')");
+  await setFilter("duration", "medium");
+  await until("document.querySelector('.game-link')?.textContent === 'Outer Wilds'");
   await setFilter("genre", "racing");
   await until("document.querySelector('#catalog-cards').textContent.includes('Игры не найдены')");
   await click('[data-action="reset"]');
-  await until("document.querySelectorAll('main article').length === 65");
+  await until("document.querySelectorAll('main article').length === 100");
+  await setFilter("sort", "shortest");
+  const shortFirst = await js("[...document.querySelectorAll('.card .game-time span[aria-label]')].map(node => Number(node.textContent.match(/\\d+/)[0]))");
+  assert.deepEqual(shortFirst, shortFirst.toSorted((a, b) => a - b));
+  await setFilter("sort", "longest");
+  const longFirst = await js("[...document.querySelectorAll('.card .game-time span[aria-label]')].map(node => Number(node.textContent.match(/\\d+/)[0]))");
+  assert.deepEqual(longFirst, longFirst.toSorted((a, b) => b - a));
+  if (process.env.GAMEPICK_EVIDENCE) {
+    await setFilter("duration", "short");
+    await setFilter("sort", "shortest");
+    await setFilter("platform", "switch");
+    await screenshot("catalog-filter");
+    await setFilter("duration", "");
+    await setFilter("platform", "");
+  }
   await click('[data-id="outer-wilds"][data-action="details"]');
   await click('dialog [data-action="save"]');
   assert.equal(await js("JSON.parse(localStorage.getItem('gamepick.collection.v1')).length"), 1);
   await key("Escape", "Escape", 27);
   await navigate("GamePick/?fresh=3#/invalid");
   await until("document.querySelector('main h1')?.textContent === 'Страница не найдена'");
-  console.log("OK · US10 · совместные фильтры, сброс, сохранение из каталога, ошибка маршрута");
+  console.log("OK · US10 · поиск, совместные фильтры, длительность, обе сортировки, сброс и сохранение из каталога");
 
   // Изолированный ответ с одной игрой воспроизводит редкий случай без совпадений
   // без изменения рабочего каталога и критериев алгоритма.
@@ -269,7 +286,7 @@ try {
   await until("document.querySelector('main').textContent.includes('Не удалось загрузить игры')");
   failCatalog = false;
   await click('[data-action="retry"]');
-  await until("document.querySelectorAll('main article').length === 65");
+  await until("document.querySelectorAll('main article').length === 100");
   console.log("OK · пустая выдача, повторный выбор, индикатор загрузки и восстановление после HTTP 503");
 
   for (const width of [320, 390, 768]) {
@@ -284,8 +301,11 @@ try {
     await click('[data-action="start"]');
     await until("document.querySelector('#quiz-form')");
     assert.equal(await js("document.documentElement.scrollWidth <= innerWidth"), true);
+    await click('a[href="#/catalog"]');
+    await until("document.querySelectorAll('#catalog-filters select').length === 4");
+    assert.equal(await js("document.documentElement.scrollWidth <= innerWidth"), true);
   }
-  console.log("OK · контроль ширины главной и опроса на 320, 390, 768 px");
+  console.log("OK · контроль ширины главной, опроса и каталога на 320, 390, 768 px");
 
   await navigate("cover-error/");
   await until("document.querySelector('.featured .game-art img')?.hidden === true");
@@ -302,7 +322,11 @@ try {
   await click('[data-action="privacy"]');
   await click('[data-action="allow"]');
   await until("window.__metrika?.length >= 2");
-  assert.equal(testTraffic.length, 1);
+  assert.deepEqual(testTraffic, ["https://mc.yandex.ru/metrika/tag.js?id=114979417"]);
+  const init = await js("window.__metrika.find(call => call[1] === 'init')");
+  assert.deepEqual(init.slice(0, 2), [114979417, "init"]);
+  assert.equal(init[2].webvisor, true);
+  assert.equal(init[2].ssr, true);
   await js("localStorage.removeItem('gamepick.draft.v1'); localStorage.removeItem('gamepick.collection.v1')");
   await navigate("tracking/?mode=allow");
   await until("document.querySelectorAll('.featured .card').length === 3 && Array.isArray(window.__metrika)");

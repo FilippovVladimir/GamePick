@@ -54,13 +54,17 @@ export function recommend(games, rawPreferences) {
     .sort((a, b) => b.score - a.score || a.game.hours - b.game.hours || a.game.title.localeCompare(b.game.title, "ru"));
 }
 
-export function filterCatalog(games, { query = "", platform = "", genre = "" } = {}) {
+export function filterCatalog(games, { query = "", platform = "", genre = "", duration = "", sort = "" } = {}) {
   const term = query.trim().toLocaleLowerCase("ru").replace(/’/g, "'");
-  return games.filter(game =>
+  const filtered = games.filter(game =>
     game.title.toLocaleLowerCase("ru").replace(/’/g, "'").includes(term)
     && (!platform || game.platforms.includes(platform))
     && (!genre || game.genres.includes(genre))
+    && (!duration || duration === "any" || durationBand(game.hours) === duration)
   );
+  if (sort === "shortest") return filtered.sort((a, b) => a.hours - b.hours);
+  if (sort === "longest") return filtered.sort((a, b) => b.hours - a.hours);
+  return filtered;
 }
 
 export function parseCatalog(value) {
