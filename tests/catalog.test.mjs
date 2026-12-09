@@ -10,6 +10,8 @@ test("реальный каталог имеет 60–100 уникальных �
   assert.throws(() => parseCatalog([]));
   assert.throws(() => parseCatalog([games[0], games[0]]));
   assert.throws(() => parseCatalog([{ ...games[0], cover: 100 }]));
+  assert.throws(() => parseCatalog([{ ...games[0], cover: "http://example.test/cover.jpg" }]));
+  assert.equal(new Set(games.map(game => game.cover)).size, games.length);
 });
 
 test("платформы обязательны и объединяются через ИЛИ", () => {
@@ -40,7 +42,7 @@ test("ранжирование даёт пустой результат и де�
 
 test("границы длительности и нормализация устаревших значений", () => {
   assert.deepEqual([7.99, 8, 20, 20.01].map(durationBand), ["short", "medium", "medium", "long"]);
-  assert.deepEqual(normalizePreferences({ platforms: ["pc", "pc", "old"], duration: "old" }),
+  assert.deepEqual(normalizePreferences({ platforms: ["pc", "pc", "old", ["xbox"]], duration: ["short"] }),
     { platforms: ["pc"], genres: [], duration: "any", experience: [] });
 });
 

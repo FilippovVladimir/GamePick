@@ -11,14 +11,14 @@ export const durations = Object.freeze({
 });
 
 const validKeys = (list, labels) => Array.isArray(list)
-  ? [...new Set(list.filter(key => Object.hasOwn(labels, key)))]
+  ? [...new Set(list.filter(key => typeof key === "string" && Object.hasOwn(labels, key)))]
   : [];
 
 export function normalizePreferences(value = {}) {
   return {
     platforms: validKeys(value?.platforms, platforms),
     genres: validKeys(value?.genres, genres),
-    duration: Object.hasOwn(durations, value?.duration) ? value.duration : "any",
+    duration: typeof value?.duration === "string" && Object.hasOwn(durations, value.duration) ? value.duration : "any",
     experience: validKeys(value?.experience, experiences)
   };
 }
@@ -71,7 +71,7 @@ export function parseCatalog(value) {
         ids.has(game.id) || typeof game.title !== "string" || !game.title.trim() ||
         typeof game.description !== "string" || !Number.isInteger(game.year) ||
         !Number.isFinite(game.hours) || game.hours <= 0 ||
-        !Number.isInteger(game.cover) || game.cover < 0 || game.cover > 5 ||
+        !validSource(game.cover) ||
         !validList(game.genres, genres) || !validList(game.platforms, platforms) ||
         !validList(game.experience, experiences) || !validSource(game.sources?.game) || !validSource(game.sources?.duration)) {
       throw new Error("Некорректная запись каталога");
@@ -86,6 +86,7 @@ function validList(list, options) {
 }
 
 function validSource(value) {
+  if (typeof value !== "string") return false;
   try { return new URL(value).protocol === "https:"; }
   catch { return false; }
 }

@@ -15,14 +15,15 @@ const gameURL = new URL("../data/games.json", import.meta.url);
 
 const steps = [
   { key: "platforms", title: "На чём ты играешь?", hint: "Выбери хотя бы одну платформу.", options: platforms, event: "platform_selected" },
-  { key: "genres", title: "Какие жанры тебе ближе?", hint: "Выбери несколько жанров или пропусти этот шаг.", options: genres, event: "genre_selected" },
-  { key: "duration", title: "Сколько времени у тебя есть?", hint: "Ориентир — время основной кампании. Длительность влияет на порядок игр.", options: durations, event: "duration_selected" },
-  { key: "experience", title: "Чего хочется от игры?", hint: "Выбери несколько вариантов или переходи к подборке.", options: experiences, event: "preferences_completed" }
+  { key: "genres", title: "Какие жанры тебе ближе?", hint: "Можно выбрать несколько жанров или пропустить этот шаг.", options: genres, event: "genre_selected" },
+  { key: "duration", title: "Сколько времени у тебя есть?", hint: "Учитываем время основной кампании. Игры нужной длины получат больше баллов.", options: durations, event: "duration_selected" },
+  { key: "experience", title: "Чего хочется от игры?", hint: "Можно отметить несколько вариантов или сразу открыть подборку.", options: experiences, event: "preferences_completed" }
 ];
 const featured = ["stardew-valley", "hades", "outer-wilds"];
+const heroImage = "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/library_hero.jpg";
 const clock = '<span class="clock" aria-hidden="true"></span>';
 const bookmark = '<span class="bookmark-icon" aria-hidden="true"></span>';
-const mark = '<span class="state-mark" aria-hidden="true">✦</span>';
+const pluralRules = new Intl.PluralRules("ru");
 
 let games = [];
 let catalogState = "loading";
@@ -59,8 +60,8 @@ function go(path) {
   else location.hash = path;
 }
 
-function heading(title, description = "", action = "") {
-  return `<header class="page-heading"><div><h1>${title}</h1>${description ? `<p>${description}</p>` : ""}</div>${action}</header>`;
+function heading(title, action = "") {
+  return `<header class="page-heading"><h1>${title}</h1>${action}</header>`;
 }
 
 function button(label, action, secondary = false, extra = "") {
@@ -68,7 +69,7 @@ function button(label, action, secondary = false, extra = "") {
 }
 
 function emptyState(title, message, action = "") {
-  return `<div class="state">${mark}<h2>${title}</h2><p>${message}</p>${action}</div>`;
+  return `<div class="state"><h2>${title}</h2><p>${message}</p>${action}</div>`;
 }
 
 function catalogStatus() {
@@ -77,12 +78,16 @@ function catalogStatus() {
   return "";
 }
 
-function gameArt(game) {
-  return `<div class="game-art art-${game.cover}" aria-hidden="true"></div>`;
+function gameArt(game, eager = false) {
+  return `<div class="game-art" aria-hidden="true">
+    <span class="cover-fallback">${escapeHTML(game.title)}</span>
+    <img src="${escapeHTML(game.cover)}" alt="" loading="${eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">
+  </div>`;
 }
 
 function timeLabel(game) {
-  return `${clock}<span aria-label="Примерно ${game.hours} часов">≈ ${game.hours} ч</span>`;
+  const unit = { one: "час", few: "часа", many: "часов", other: "часа" }[pluralRules.select(game.hours)];
+  return `${clock}<span aria-label="Примерно ${game.hours} ${unit}">≈ ${game.hours} ч</span>`;
 }
 
 function saveButton(game, source, detailed = false) {
@@ -108,7 +113,7 @@ function reasonText(entry) {
 function card(game, source, entry = null) {
   const title = escapeHTML(game.title);
   return `<article class="card">
-    ${gameArt(game)}
+    ${gameArt(game, source === "home")}
     <div class="card-body">
       <div class="card-info">
         <h3><button class="game-link" type="button" data-action="details" data-id="${game.id}" data-source="${source}">${title}</button></h3>
@@ -123,14 +128,16 @@ function card(game, source, entry = null) {
 function home() {
   const picks = featured.map(id => games.find(game => game.id === id)).filter(Boolean);
   return `<section class="hero" aria-labelledby="main-title">
+    <img class="hero-image" src="${heroImage}" alt="" fetchpriority="high" referrerpolicy="no-referrer">
     <div class="hero-content">
-      <h1 id="main-title">Найди свою<br><em>следующую игру.</em></h1>
-      <p>Подбор игр под платформу, вкусы и время, которое у тебя есть.</p>
-      ${button('Начать подбор <span aria-hidden="true">→</span>', "start")}
+      <h1 id="main-title">Во что<br><em>поиграть?</em></h1>
+      <p>Укажи платформу, любимые жанры и сколько времени есть на игру.</p>
+      ${button("Начать подбор", "start")}
     </div>
+    <a class="hero-credit" href="https://www.mobiusdigitalgames.com/outer-wilds.html" target="_blank" rel="noopener noreferrer">Outer Wilds · Mobius Digital</a>
   </section>
   <section class="featured" aria-labelledby="featured-title">
-    <div class="section-heading"><h2 id="featured-title">Игры из каталога</h2><a href="#/catalog" class="inline-link">Весь каталог <span aria-hidden="true">↗</span></a></div>
+    <div class="section-heading"><h2 id="featured-title">Игры из каталога</h2><a href="#/catalog" class="inline-link">Весь каталог</a></div>
     ${catalogStatus() || `<div class="card-grid">${picks.map(game => card(game, "home")).join("")}</div>`}
   </section>`;
 }
@@ -153,7 +160,7 @@ function quiz(index) {
         </label>`).join("")}</div>
         <p id="quiz-error" class="error" tabindex="-1" hidden>Выбери хотя бы одну платформу.</p>
       </fieldset>
-      <div class="quiz-actions">${back}<button type="submit" class="button primary">${index === steps.length - 1 ? "Показать подборку" : "Продолжить"} <span aria-hidden="true">→</span></button></div>
+      <div class="quiz-actions">${back}<button type="submit" class="button primary">${index === steps.length - 1 ? "Показать подборку" : "Продолжить"}</button></div>
     </form>
   </section>`;
 }
@@ -167,7 +174,7 @@ function results() {
     ...preferences.experience.map(key => experiences[key]), ...(preferences.duration !== "any" ? [durations[preferences.duration]] : [])
   ];
   const actions = button("Изменить параметры", "edit", true);
-  return heading("Твоя подборка", "Игры для выбранных платформ и предпочтений.", actions) +
+  return heading("Твоя подборка", actions) +
     `<ul class="tags summary" aria-label="Параметры подбора">${active.map(label => `<li>${label}</li>`).join("")}</ul>` +
     (visibleResults.length
       ? `<p class="result-count">${countLabel(visibleResults.length)}</p><div class="card-grid">${visibleResults.map(entry => card(entry.game, "results", entry)).join("")}</div>`
@@ -175,7 +182,7 @@ function results() {
 }
 
 function countLabel(count) {
-  const ending = new Intl.PluralRules("ru").select(count);
+  const ending = pluralRules.select(count);
   return `${count} ${{ one: "игра", few: "игры", many: "игр", other: "игры" }[ending]}`;
 }
 
@@ -193,7 +200,7 @@ function catalogCards() {
 }
 
 function catalog() {
-  return heading("Каталог игр", "Найди игру по названию, платформе или жанру.") + (catalogStatus() || `
+  return heading("Каталог игр") + (catalogStatus() || `
     <form id="catalog-filters" class="filters" role="search" aria-label="Поиск и фильтры">
       <label class="field"><span>Название игры</span><input name="query" type="search" class="ym-disable-keys" maxlength="100" placeholder="Например, Outer Wilds" value="${escapeHTML(catalogFilters.query)}"></label>
       ${filterField("platform", "Платформа", "Все платформы", platforms)}
@@ -204,7 +211,7 @@ function catalog() {
 
 function savedPage() {
   const list = [...collection].map(id => games.find(game => game.id === id)).filter(Boolean);
-  return heading("Коллекция", "Здесь хранятся сохранённые игры.") + (catalogStatus() || (list.length
+  return heading("Коллекция") + (catalogStatus() || (list.length
     ? `<p class="result-count">${countLabel(list.length)}</p><div class="card-grid">${list.map(game => card(game, "collection")).join("")}</div>`
     : emptyState("Коллекция пока пуста", "Сохрани игру из подборки или каталога, чтобы вернуться к ней позже.", button("Начать подбор", "start"))));
 }
@@ -221,9 +228,9 @@ function render(focus = false) {
   if (page.view === "results") main.innerHTML = results();
   if (page.view === "catalog") main.innerHTML = catalog();
   if (page.view === "collection") main.innerHTML = savedPage();
-  if (page.view === "unknown") main.innerHTML = heading("Страница не найдена") + emptyState("Проверь адрес страницы", "Вернись на главную, чтобы продолжить.", '<a href="#/" class="button primary">На главную</a>');
+  if (page.view === "unknown") main.innerHTML = heading("Страница не найдена") + emptyState("Проверь адрес", "Можно вернуться на главную.", '<a href="#/" class="button primary">На главную</a>');
   const title = main.querySelector("h1");
-  document.title = page.view === "home" ? "GamePick — найди свою следующую игру" : `${title.textContent} · GamePick`;
+  document.title = page.view === "home" ? "GamePick — во что поиграть?" : `${title.textContent} · GamePick`;
   for (const link of document.querySelectorAll("[data-nav]")) {
     if (link.dataset.nav === page.view) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -246,8 +253,8 @@ function updateCount() {
 
 function openDetails(game, source, trigger) {
   const currentEntry = source === "results" ? visibleResults.find(entry => entry.game.id === game.id) : null;
-  currentDialog = { game, source, trigger };
-  gameDialog.innerHTML = `<div class="dialog-art">${gameArt(game)}
+  currentDialog = { trigger };
+  gameDialog.innerHTML = `<div class="dialog-art">${gameArt(game, true)}
     ${button('<span aria-hidden="true">×</span>', "close-game", true, 'aria-label="Закрыть" data-icon="true" autofocus')}
     </div><div class="dialog-body">
       <h2 id="game-title">${escapeHTML(game.title)}</h2>
@@ -256,7 +263,7 @@ function openDetails(game, source, trigger) {
       <dl class="facts"><dt>Платформы</dt><dd>${game.platforms.map(value => platforms[value]).join(" · ")}</dd>
         <dt>Игровой опыт</dt><dd>${game.experience.map(value => experiences[value]).join(" · ")}</dd></dl>
       ${reasonText(currentEntry)}
-      <div class="detail-actions">${saveButton(game, source, true)}<a class="inline-link" href="${escapeHTML(game.sources.game)}" target="_blank" rel="noopener noreferrer">Источник об игре <span aria-label="в новой вкладке">↗</span></a>
+      <div class="detail-actions">${saveButton(game, source, true)}<a class="inline-link" href="${escapeHTML(game.sources.game)}" target="_blank" rel="noopener noreferrer">Страница игры <span aria-label="в новой вкладке">↗</span></a>
         <a class="inline-link" href="${escapeHTML(game.sources.duration)}" target="_blank" rel="noopener noreferrer">Оценка времени <span aria-label="в новой вкладке">↗</span></a></div>
       <p class="detail-feedback" role="status"></p>
     </div>`;
@@ -294,7 +301,7 @@ function toggleGame(game, source) {
   else collection.delete(game.id);
   const persisted = writeStored(collectionKey, [...collection]);
   notify(!persisted ? "Изменение доступно до закрытия страницы. Браузер заблокировал сохранение." :
-    added ? `«${game.title}» добавлена в коллекцию.` : `«${game.title}» удалена из коллекции.`);
+    added ? `Добавлено в коллекцию: ${game.title}.` : `Удалено из коллекции: ${game.title}.`);
   if (added && source === "results" && visibleResults.some(entry => entry.game.id === game.id)) {
     track("game_saved", { game_id: game.id, source: currentDialog ? "detail" : "card" });
   }
@@ -342,6 +349,10 @@ function saveDraft(form) {
   writeStored(draftKey, draft);
   return step;
 }
+
+document.addEventListener("error", event => {
+  if (event.target.matches?.(".game-art img, .hero-image")) event.target.hidden = true;
+}, true);
 
 document.addEventListener("click", event => {
   const control = event.target.closest("[data-action]");
@@ -416,7 +427,8 @@ main.addEventListener("input", event => {
 });
 
 gameDialog.addEventListener("close", () => {
-  const trigger = currentDialog?.trigger;
+  if (!currentDialog) return;
+  const { trigger } = currentDialog;
   currentDialog = null;
   if (trigger?.isConnected) trigger.focus({ preventScroll: true });
   else (main.querySelector('[data-action="save"], [data-action="start"]') || main).focus({ preventScroll: true });
@@ -432,7 +444,10 @@ privacyDialog.addEventListener("cancel", () => {
 });
 
 window.addEventListener("hashchange", () => {
-  if (gameDialog.open) gameDialog.close();
+  if (gameDialog.open) {
+    currentDialog = null;
+    gameDialog.close();
+  }
   render(true);
 });
 window.addEventListener("storage", event => {

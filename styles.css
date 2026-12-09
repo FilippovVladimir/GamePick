@@ -51,9 +51,10 @@ main { flex: 1; padding-block: 32px 64px; }
 .hero {
   position: relative; isolation: isolate; overflow: hidden; min-height: 500px; display: flex; align-items: center;
   border-radius: 24px; border: 1px solid #353d31;
-  background: #19251d url("assets/hero.jpg") center 48% / cover no-repeat;
+  background: #15191e;
 }
-.hero::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, #101215 0%, #101215e0 23%, #1012155e 60%, #10121506 100%); }
+.hero-image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
+.hero::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, #101215 0%, #101215e8 28%, #10121539 68%, #1012150a 100%); }
 .hero-content { padding: clamp(24px, 5vw, 64px); }
 .hero h1 { font-size: clamp(2.7rem, 5.4vw, 4.5rem); font-weight: 800; line-height: 1.04; letter-spacing: -.065em; }
 .hero em { color: var(--accent); font-style: normal; }
@@ -70,6 +71,7 @@ main { flex: 1; padding-block: 32px 64px; }
 .button.secondary:hover { background: var(--raised); border-color: var(--muted); }
 .button:disabled { opacity: .48; cursor: default; }
 .hero .button { min-height: 50px; padding-inline: 19px; }
+.hero-credit { position: absolute; bottom: 14px; right: 16px; color: var(--text); background: #101215e8; border-radius: 6px; padding: 3px 8px; font-size: .75rem; text-underline-offset: 3px; }
 .button[data-icon] { width: 44px; min-width: 44px; padding: 0; font-size: 1.38rem; }
 .button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
 .bookmark-icon { display: block; position: relative; width: 12px; height: 15px; border: 1.5px solid currentColor; border-bottom: 0; border-radius: 2px 2px 0 0; }
@@ -84,21 +86,14 @@ main { flex: 1; padding-block: 32px 64px; }
 .section-heading a { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
 .page-heading { margin: 22px 0 26px; }
 .page-heading h1 { font-size: clamp(2.1rem, 4.5vw, 3.2rem); letter-spacing: -.055em; font-weight: 800; }
-.page-heading p, .muted { color: var(--muted); }
-.page-heading p { margin-top: 9px; }
+.muted { color: var(--muted); }
 .card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .card { min-width: 0; border: 1px solid var(--border); border-radius: 16px; background: var(--panel); }
 .card:hover { border-color: var(--control); }
-.game-art { display: block; position: relative; overflow: hidden; width: 100%; background: #272d2b; }
-.card .game-art { aspect-ratio: 2 / 1; border-radius: 15px 15px 0 0; }
-.game-art::before {
-  position: absolute; content: ""; width: 100%; aspect-ratio: 1;
-  top: 50%; left: 0; transform: translateY(-50%);
-  background: url("assets/covers.jpg") var(--art-x, 0%) var(--art-y, 0%) / 300% 200% no-repeat;
-}
-.art-1, .art-4 { --art-x: 50%; }
-.art-2, .art-5 { --art-x: 100%; }
-.art-3, .art-4, .art-5 { --art-y: 100%; }
+.game-art { display: grid; position: relative; overflow: hidden; width: 100%; aspect-ratio: 460 / 215; place-items: center; background: #15171a; }
+.card .game-art { border-radius: 15px 15px 0 0; }
+.cover-fallback { padding: 16px; text-align: center; color: var(--muted); font-weight: 650; }
+.game-art img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; background: #15171a; }
 .card-body { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 4px 12px; padding: 16px; }
 .card h3 { font-weight: 750; font-size: 1.16rem; }
 .game-link { text-align: left; display: inline-block; color: var(--text); padding: 3px 0; border: none; background: transparent; font: inherit; overflow-wrap: anywhere; min-height: 30px; }
@@ -140,7 +135,6 @@ fieldset[aria-invalid="true"] .option { border-color: var(--error); }
 .field input:hover, .field select:hover { border-color: var(--muted); }
 
 .state { padding: 36px 22px; min-height: 210px; text-align: center; border: 1px solid var(--border); border-radius: 18px; background: var(--panel); display: grid; justify-items: center; align-content: center; gap: 9px; }
-.state-mark { font-size: 1.4rem; color: var(--accent); }
 .state h2 { font-size: clamp(1.2rem, 3vw, 1.55rem); }
 .state p { color: var(--muted); max-width: 48ch; }
 .state .button { margin-top: 7px; }
@@ -151,7 +145,6 @@ dialog { border: 1px solid var(--border); border-radius: 22px; background: var(-
 body:has(dialog[open]) { overflow: hidden; }
 dialog::backdrop { background: #050607d1; }
 .dialog-art { position: relative; }
-.dialog-art .game-art { aspect-ratio: 2.45 / 1; }
 .dialog-art button { position: absolute; top: 12px; right: 12px; }
 .dialog-body { padding: clamp(19px, 5vw, 33px); }
 .dialog-body h2 { font-size: clamp(1.7rem, 5vw, 2.65rem); letter-spacing: -.045em; overflow-wrap: anywhere; margin-bottom: 9px; }
@@ -179,8 +172,9 @@ dialog::backdrop { background: #050607d1; }
   .site-nav a { font-size: .84rem; gap: 4px; }
   .nav-bookmark { display: none; }
   main { padding-block: 20px 46px; }
-  .hero { min-height: 475px; border-radius: 18px; align-items: end; background-position: 69% 26%; }
-  .hero-content { padding: 22px; }
+  .hero { min-height: 475px; border-radius: 18px; align-items: end; }
+  .hero-image { object-position: 82% center; }
+  .hero-content { padding: 22px 22px 52px; }
   .hero h1 { font-size: clamp(2rem, 9.5vw, 3.7rem); }
   .hero p { margin: 15px 0 21px; }
   .hero::before { background: linear-gradient(180deg, #10121515 10%, #1012152a 36%, #101215e6 63%, #101215 100%); }
@@ -194,11 +188,10 @@ dialog::backdrop { background: #050607d1; }
   .option input { width: 15px; height: 15px; }
   .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .filters .field:first-child { grid-column: 1 / -1; }
-  .dialog-art .game-art { aspect-ratio: 1.65 / 1; }
   .facts { grid-template-columns: 1fr; gap: 2px; }
   .facts dt:not(:first-child) { margin-top: 7px; }
   .footer-layout { flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; }
+  .spinner { animation: none; }
 }

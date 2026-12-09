@@ -18,13 +18,13 @@
       "cozy",
       "explore"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/413150/",
       "platform": "https://www.igdb.com/search?type=1&q=Stardew%20Valley",
       "duration": "https://howlongtobeat.com/game/34716"
     },
-    "description": "Освой заброшенную ферму, выращивай урожай и знакомься с жителями долины."
+    "description": "Старая ферма достаётся герою в наследство. Здесь можно выращивать овощи, рыбачить, спускаться в шахты и постепенно знакомиться со всеми жителями долины."
   },
   {
     "id": "hades",
@@ -45,13 +45,13 @@
       "fast",
       "story"
     ],
-    "cover": 1,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1145360/",
       "platform": "https://www.igdb.com/search?type=1&q=Hades",
       "duration": "https://howlongtobeat.com/game/62941"
     },
-    "description": "Загрей пробивается из подземного царства, каждый раз меняя оружие и дары богов."
+    "description": "Загрей пытается сбежать из царства мёртвых. В каждой попытке меняются комнаты и дары богов, а гибель возвращает его домой к новым разговорам с семьёй."
   },
   {
     "id": "outer-wilds",
@@ -72,13 +72,13 @@
       "explore",
       "story"
     ],
-    "cover": 2,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/753640/",
       "platform": "https://www.igdb.com/search?type=1&q=Outer%20Wilds",
       "duration": "https://howlongtobeat.com/game/57527"
     },
-    "description": "Исследуй маленькую солнечную систему и разгадай причину повторяющейся временной петли."
+    "description": "На первом же вылете космонавт оказывается во временной петле. У него есть корабль, переводчик и несколько планет, на которых остались следы исчезнувшей цивилизации."
   },
   {
     "id": "celeste",
@@ -98,13 +98,13 @@
       "fast",
       "story"
     ],
-    "cover": 3,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/504230/",
       "platform": "https://www.igdb.com/search?type=1&q=Celeste",
       "duration": "https://howlongtobeat.com/game/42818"
     },
-    "description": "Мэдлин поднимается на гору, где каждый экран проверяет точность прыжков и рывков."
+    "description": "Мэдлин поднимается на гору Селеста. Короткие уровни построены вокруг прыжка, рывка и умения вовремя зацепиться за стену. После падения можно сразу попробовать снова."
   },
   {
     "id": "subnautica",
@@ -124,13 +124,13 @@
     "experience": [
       "explore"
     ],
-    "cover": 4,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/264710/",
       "platform": "https://www.igdb.com/search?type=1&q=Subnautica",
       "duration": "https://howlongtobeat.com/game/23740"
     },
-    "description": "Ныряй за ресурсами, строй подводную базу и расследуй крушение на океанической планете."
+    "description": "После крушения корабля герой остаётся один на океанической планете. Первые вылазки проходят на мелководье. Чтобы спуститься глубже, придётся построить базу и подводный транспорт."
   },
   {
     "id": "disco-elysium",
@@ -151,13 +151,13 @@
       "story",
       "explore"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/632470/",
       "platform": "https://www.igdb.com/search?type=1&q=Disco%20Elysium%3A%20The%20Final%20Cut",
       "duration": "https://howlongtobeat.com/game/57335"
     },
-    "description": "Детектив расследует убийство в приморском районе и спорит с голосами собственных навыков."
+    "description": "Детектив просыпается без памяти и узнаёт, что ему поручено расследование убийства. В разговор вмешиваются его навыки: один замечает улику, другой советует наврать свидетелю."
   },
   {
     "id": "hollow-knight",
@@ -178,13 +178,13 @@
       "explore",
       "fast"
     ],
-    "cover": 3,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/367520/",
       "platform": "https://www.igdb.com/search?type=1&q=Hollow%20Knight",
       "duration": "https://howlongtobeat.com/game/26286"
     },
-    "description": "Спускайся в руины Халлоунеста, находи новые способности и открывай проходы в знакомых пещерах."
+    "description": "Под городком Грязьмут скрывается подземное королевство Халлоунест. Новая способность часто открывает путь в ту часть пещеры, куда раньше нельзя было попасть."
   },
   {
     "id": "portal",
@@ -203,13 +203,13 @@
       "tactics",
       "story"
     ],
-    "cover": 4,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/400/",
       "platform": "https://www.igdb.com/search?type=1&q=Portal",
       "duration": "https://howlongtobeat.com/game/7230"
     },
-    "description": "Соединяй две точки пространства порталами и проходи испытания лаборатории Aperture."
+    "description": "Портальная пушка соединяет две поверхности. Чтобы выбраться из камер Aperture, приходится переносить предметы сквозь порталы и использовать скорость падения."
   },
   {
     "id": "portal-2",
@@ -229,13 +229,13 @@
       "tactics",
       "story"
     ],
-    "cover": 4,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/620/",
       "platform": "https://www.igdb.com/search?type=1&q=Portal%202",
       "duration": "https://howlongtobeat.com/game/7231"
     },
-    "description": "Меняй устройство испытательных залов с помощью порталов, света и разноцветных гелей."
+    "description": "Во второй части Portal к порталам добавились световые мосты и гели, меняющие свойства пола. В одиночной кампании есть история лаборатории, а для двух игроков сделали отдельные задачи."
   },
   {
     "id": "a-short-hike",
@@ -256,13 +256,13 @@
       "cozy",
       "explore"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1055540/",
       "platform": "https://www.igdb.com/search?type=1&q=A%20Short%20Hike",
       "duration": "https://howlongtobeat.com/game/66152"
     },
-    "description": "Поднимись на вершину острова, попутно разговаривая с соседями и собирая перья для полёта."
+    "description": "Клэр приехала на остров и хочет подняться на вершину, чтобы поймать сигнал телефона. По дороге можно рыбачить, собирать перья или просто свернуть с тропы."
   },
   {
     "id": "unpacking",
@@ -283,13 +283,13 @@
       "cozy",
       "story"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135690/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1135690/",
       "platform": "https://www.igdb.com/search?type=1&q=Unpacking",
       "duration": "https://howlongtobeat.com/game/69666"
     },
-    "description": "Распаковывай коробки в разных домах и узнавай историю их хозяйки по вещам."
+    "description": "Вещи в коробках рассказывают историю переездов. Игрок раскладывает их по комнатам и постепенно замечает, что меняется в жизни хозяйки."
   },
   {
     "id": "journey",
@@ -307,13 +307,13 @@
       "explore",
       "cozy"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638230/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/638230/",
       "platform": "https://www.igdb.com/search?type=1&q=Journey",
       "duration": "https://howlongtobeat.com/game/4867"
     },
-    "description": "Пересекай пустыню к далёкой горе и встречай попутчиков на песчаных тропах."
+    "description": "Путешественник идёт через пески к горе на горизонте. Иногда на пути встречается другой игрок, с которым можно общаться короткими звуками."
   },
   {
     "id": "firewatch",
@@ -333,13 +333,13 @@
       "story",
       "explore"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383870/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/383870/",
       "platform": "https://www.igdb.com/search?type=1&q=Firewatch",
       "duration": "https://howlongtobeat.com/game/26806"
     },
-    "description": "Пожарный наблюдатель исследует лес Вайоминга и поддерживает связь с коллегой по рации."
+    "description": "Генри устраивается пожарным наблюдателем в лесу Вайоминга. Днём он обходит окрестности, а разговоры по рации с Делайлой меняют его представление о том, зачем он сюда приехал."
   },
   {
     "id": "what-remains",
@@ -359,13 +359,13 @@
       "story",
       "explore"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/501300/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/501300/",
       "platform": "https://www.igdb.com/search?type=1&q=What%20Remains%20of%20Edith%20Finch",
       "duration": "https://howlongtobeat.com/game/45392"
     },
-    "description": "Эдит возвращается в дом семьи Финч и собирает истории родственников по их комнатам."
+    "description": "Эдит возвращается в дом семьи Финч. За каждой закрытой дверью сохранилась история одного родственника, и игра рассказывает её через отдельную сцену со своим управлением."
   },
   {
     "id": "gris",
@@ -386,13 +386,13 @@
       "cozy",
       "story"
     ],
-    "cover": 3,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/683320/",
       "platform": "https://www.igdb.com/search?type=1&q=GRIS",
       "duration": "https://howlongtobeat.com/game/62257"
     },
-    "description": "Проходи через меняющиеся акварельные пейзажи, открывая новые способы движения."
+    "description": "Грис проходит через акварельный мир, который постепенно наполняется цветом. Новые способности помогают пересекать пустыни, разрушать преграды и исследовать глубины."
   },
   {
     "id": "neva",
@@ -413,13 +413,13 @@
       "story",
       "fast"
     ],
-    "cover": 3,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420660/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/2420660/",
       "platform": "https://www.igdb.com/search?type=1&q=Neva",
       "duration": "https://howlongtobeat.com/game/129246"
     },
-    "description": "Альба и волчица проходят через сезоны меняющегося мира, сражаясь с его разрушением."
+    "description": "Альба и волчица Нева путешествуют вместе, пока времена года меняются, а лес гибнет. Волчица взрослеет и со временем помогает Альбе в боях и на опасных переходах."
   },
   {
     "id": "spiritfarer",
@@ -440,13 +440,13 @@
       "cozy",
       "story"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/972660/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/972660/",
       "platform": "https://www.igdb.com/search?type=1&q=Spiritfarer",
       "duration": "https://howlongtobeat.com/game/68189"
     },
-    "description": "Перевози духов на корабле, обустраивай их каюты и помогай завершить незаконченные дела."
+    "description": "Стелла перевозит духов на корабле и помогает им закончить земные дела. Между остановками она строит каюты, выращивает еду и готовит пассажирам любимые блюда."
   },
   {
     "id": "coffee-talk",
@@ -467,13 +467,13 @@
       "cozy",
       "story"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/914800/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/914800/",
       "platform": "https://www.igdb.com/search?type=1&q=Coffee%20Talk",
       "duration": "https://howlongtobeat.com/game/73219"
     },
-    "description": "Готовь напитки в ночном кафе и слушай разговоры жителей альтернативного Сиэтла."
+    "description": "В ночном кафе бариста готовит напитки для людей, эльфов и других жителей Сиэтла. Пока заваривается кофе, гости рассказывают, что у них произошло за день."
   },
   {
     "id": "chicory",
@@ -495,13 +495,13 @@
       "story",
       "explore"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1123450/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1123450/",
       "platform": "https://www.igdb.com/search?type=1&q=Chicory%3A%20A%20Colorful%20Tale",
       "duration": "https://howlongtobeat.com/game/71074"
     },
-    "description": "Раскрашивай чёрно-белый мир волшебной кистью и решай задачи цветом."
+    "description": "Из мира исчезли все краски. Волшебная кисть позволяет вернуть цвет любому участку экрана и взаимодействовать с растениями и другими объектами."
   },
   {
     "id": "dredge",
@@ -522,13 +522,13 @@
       "explore",
       "story"
     ],
-    "cover": 4,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1562430/",
       "platform": "https://www.igdb.com/search?type=1&q=DREDGE",
       "duration": "https://howlongtobeat.com/game/94128"
     },
-    "description": "Рыбачь у туманных островов, улучшай лодку и решай, когда безопаснее вернуться в порт."
+    "description": "Рыбак ищет улов у незнакомых островов и складывает его в тесный трюм. Ночью растёт тревога, поэтому приходится выбирать, продолжать ли рыбалку или вернуться к причалу."
   },
   {
     "id": "dave-the-diver",
@@ -549,13 +549,13 @@
       "cozy",
       "explore"
     ],
-    "cover": 4,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1868140/",
       "platform": "https://www.xbox.com/en-US/games/store/dave-the-diver/9PC1ZMD65L0T",
       "duration": "https://howlongtobeat.com/game/115577"
     },
-    "description": "Днём добывай рыбу в постоянно меняющейся бухте, вечером подавай её гостям суши-бара."
+    "description": "У Дейва две работы: днём он ныряет за рыбой, вечером обслуживает суши-бар. Добыча с погружения определяет, что окажется в меню."
   },
   {
     "id": "balatro",
@@ -575,13 +575,13 @@
     "experience": [
       "tactics"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/2379780/",
       "platform": "https://www.igdb.com/search?type=1&q=Balatro",
       "duration": "https://howlongtobeat.com/game/132112"
     },
-    "description": "Собирай покерные комбинации и усиливай их джокерами, чтобы пройти цепочку раундов."
+    "description": "В каждом раунде нужно набрать заданное число очков покерными комбинациями. Эффекты джокеров меняют правила подсчёта и помогают собрать колоду под один приём."
   },
   {
     "id": "slay-the-spire",
@@ -601,13 +601,13 @@
     "experience": [
       "tactics"
     ],
-    "cover": 1,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/646570/",
       "platform": "https://www.igdb.com/search?type=1&q=Slay%20the%20Spire",
       "duration": "https://howlongtobeat.com/game/51390"
     },
-    "description": "Собирай карточную колоду и подбирай порядок атак, защит и эффектов в каждом бою."
+    "description": "Герой поднимается по башне с колодой карт. После боя можно взять новую карту или пропустить награду, чтобы не мешать картам, на которых держится тактика."
   },
   {
     "id": "into-the-breach",
@@ -625,13 +625,13 @@
     "experience": [
       "tactics"
     ],
-    "cover": 2,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/590380/",
       "platform": "https://www.igdb.com/search?type=1&q=Into%20the%20Breach",
       "duration": "https://howlongtobeat.com/game/46439"
     },
-    "description": "Командуй тремя мехами и используй заранее показанные ходы противника для защиты городов."
+    "description": "Три меха защищают города от гигантских насекомых. Ходы врага видны заранее, поэтому часто выгоднее сдвинуть противника с клетки, чем нанести ему урон."
   },
   {
     "id": "ftl",
@@ -648,13 +648,13 @@
     "experience": [
       "tactics"
     ],
-    "cover": 2,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212680/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/212680/",
       "platform": "https://www.igdb.com/search?type=1&q=FTL%3A%20Faster%20Than%20Light",
       "duration": "https://howlongtobeat.com/game/3738"
     },
-    "description": "Веди экипаж через сектора галактики, ремонтируя системы корабля прямо во время боёв."
+    "description": "Экипаж ведёт корабль через несколько секторов к флоту Федерации. В бою нужно делить энергию между системами, тушить пожары и отправлять людей чинить пробоины."
   },
   {
     "id": "civ-vi",
@@ -674,13 +674,13 @@
     "experience": [
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/289070/",
       "platform": "https://www.igdb.com/search?type=1&q=Sid%20Meier%E2%80%99s%20Civilization%20VI",
       "duration": "https://howlongtobeat.com/game/37867"
     },
-    "description": "Развивай цивилизацию по эпохам, размещай районы и выбирай путь к победе."
+    "description": "Цивилизация развивается от первого поселения до космической программы. Районы занимают клетки на карте, и их соседи дают бонусы, которые полезно учитывать ещё при основании города."
   },
   {
     "id": "xcom-2",
@@ -700,13 +700,13 @@
     "experience": [
       "tactics"
     ],
-    "cover": 2,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/268500/",
       "platform": "https://www.igdb.com/search?type=1&q=XCOM%202",
       "duration": "https://howlongtobeat.com/game/28279"
     },
-    "description": "Руководи сопротивлением и расставляй бойцов в тактических миссиях с укрытиями."
+    "description": "Подпольный отряд пытается вернуть Землю. В миссиях бойцы используют укрытия и фланговые атаки. Потеря ветерана меняет состав команды на всю кампанию."
   },
   {
     "id": "tactics-ogre",
@@ -726,13 +726,13 @@
       "tactics",
       "story"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1451090/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1451090/",
       "platform": "https://www.igdb.com/search?type=1&q=Tactics%20Ogre%3A%20Reborn",
       "duration": "https://howlongtobeat.com/game/111710"
     },
-    "description": "Собери отряд для сражений на многоуровневых картах и принимай решения о судьбе Валерии."
+    "description": "История гражданской войны в Валерии меняется в зависимости от решений героя. В бою важны высота, расположение отряда и порядок ходов."
   },
   {
     "id": "triangle-strategy",
@@ -753,13 +753,13 @@
       "tactics",
       "story"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850510/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1850510/",
       "platform": "https://www.square-enix-games.com/en_US/news/triangle-strategy-xbox-playstation",
       "duration": "https://howlongtobeat.com/game/88750"
     },
-    "description": "Решай судьбу дома Вольффорт голосованием соратников и боями на клетчатых полях."
+    "description": "Соратники Сереноа голосуют за дальнейший путь, и герой может попытаться их переубедить. На тактических картах помогают высота, обход с тыла и свойства местности."
   },
   {
     "id": "baba-is-you",
@@ -776,13 +776,13 @@
     "experience": [
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/736260/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/736260/",
       "platform": "https://www.igdb.com/search?type=1&q=Baba%20Is%20You",
       "duration": "https://howlongtobeat.com/game/52538"
     },
-    "description": "Двигай блоки со словами, чтобы переписывать правила уровня и дотянуться до цели."
+    "description": "Слова в уровне работают как правила. Если передвинуть блоки и собрать фразу «Wall Is You», игрок начинает управлять стенами."
   },
   {
     "id": "the-witness",
@@ -802,13 +802,13 @@
       "explore",
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/210970/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/210970/",
       "platform": "https://www.igdb.com/search?type=1&q=The%20Witness",
       "duration": "https://howlongtobeat.com/game/10273"
     },
-    "description": "Осматривай остров и выясняй правила панелей с лабиринтами по окружающим подсказкам."
+    "description": "На острове много панелей с лабиринтами. Правила почти нигде не написаны: их подсказывают формы дорожек, тени и другие детали вокруг панели."
   },
   {
     "id": "obrodinn",
@@ -829,13 +829,13 @@
       "tactics",
       "story"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/653530/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/653530/",
       "platform": "https://www.igdb.com/search?type=1&q=Return%20of%20the%20Obra%20Dinn",
       "duration": "https://howlongtobeat.com/game/61882"
     },
-    "description": "Страховой следователь восстанавливает судьбы пассажиров и команды вернувшегося судна."
+    "description": "Следователь приходит на корабль без экипажа. Карманные часы показывают последние секунды жизни погибших, а по этим сценам нужно установить, кто есть кто."
   },
   {
     "id": "tunic",
@@ -856,13 +856,13 @@
       "explore",
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/553420/",
       "platform": "https://www.igdb.com/search?type=1&q=TUNIC",
       "duration": "https://howlongtobeat.com/game/52546"
     },
-    "description": "Исследуй земли маленького лиса и собирай страницы руководства, в которых спрятаны секреты."
+    "description": "Лис исследует руины и собирает страницы игрового руководства. На полях нарисованы маршруты и приёмы, которыми можно было пользоваться с самого начала."
   },
   {
     "id": "ori-will",
@@ -882,13 +882,13 @@
       "explore",
       "fast"
     ],
-    "cover": 3,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1057090/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1057090/",
       "platform": "https://www.igdb.com/search?type=1&q=Ori%20and%20the%20Will%20of%20the%20Wisps",
       "duration": "https://howlongtobeat.com/game/46428"
     },
-    "description": "Ори ищет совёнка Ку в огромном лесу, открывая новые способы перемещения и боя."
+    "description": "Ори ищет совёнка Ку в лесу Нивен. Некоторые участки открываются после получения новой способности, другие требуют связать несколько прыжков и рывков подряд."
   },
   {
     "id": "deadcells",
@@ -909,13 +909,13 @@
       "fast",
       "explore"
     ],
-    "cover": 1,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/588650/",
       "platform": "https://www.igdb.com/search?type=1&q=Dead%20Cells",
       "duration": "https://howlongtobeat.com/game/45727"
     },
-    "description": "Беги через меняющиеся подземелья, сочетая оружие и улучшения между попытками."
+    "description": "После каждой гибели герой начинает новую попытку с другим набором оружия. Маршрут идёт через меняющиеся уровни, где можно искать чертежи и открывать постоянные улучшения."
   },
   {
     "id": "cuphead",
@@ -935,13 +935,13 @@
     "experience": [
       "fast"
     ],
-    "cover": 1,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/268910/",
       "platform": "https://www.igdb.com/search?type=1&q=Cuphead",
       "duration": "https://howlongtobeat.com/game/21680"
     },
-    "description": "Сражайся с боссами в рисованных декорациях и учись распознавать смену их атак."
+    "description": "Большая часть игры состоит из боёв с боссами. У каждого несколько фаз, а их анимация напоминает рисованные мультфильмы 1930-х."
   },
   {
     "id": "katana-zero",
@@ -961,13 +961,13 @@
       "fast",
       "story"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460950/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/460950/",
       "platform": "https://www.igdb.com/search?type=1&q=Katana%20ZERO",
       "duration": "https://howlongtobeat.com/game/33020"
     },
-    "description": "Планируй короткие стычки с перемоткой и собирай прошлое героя из фрагментов памяти."
+    "description": "Герой с катаной проходит комнаты, где хватает одного попадания. После ошибки время отматывается, и можно сразу попробовать другую последовательность действий."
   },
   {
     "id": "neon-white",
@@ -987,13 +987,13 @@
     "experience": [
       "fast"
     ],
-    "cover": 2,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1533420/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1533420/",
       "platform": "https://www.igdb.com/search?type=1&q=Neon%20White",
       "duration": "https://howlongtobeat.com/game/88760"
     },
-    "description": "Используй карты оружия как атаки и специальные прыжки, сокращая маршрут через небесные арены."
+    "description": "На коротких небесных трассах карты работают и как оружие, и как способ перемещения. Сброшенная карта может дать рывок или прыжок и сократить время прохождения."
   },
   {
     "id": "doom",
@@ -1012,13 +1012,13 @@
     "experience": [
       "fast"
     ],
-    "cover": 1,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/379720/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/379720/",
       "platform": "https://www.igdb.com/search?type=1&q=DOOM%20%282016%29",
       "duration": "https://howlongtobeat.com/game/2708"
     },
-    "description": "Перемещайся между аренами марсианского комплекса и меняй оружие в ближнем бою."
+    "description": "На марсианской базе почти нет времени стоять за укрытием. Запас здоровья и патроны восстанавливаются за счёт ближнего боя и движения по арене."
   },
   {
     "id": "titanfall-2",
@@ -1038,13 +1038,13 @@
       "fast",
       "story"
     ],
-    "cover": 2,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1237970/",
       "platform": "https://www.igdb.com/search?type=1&q=Titanfall%202",
       "duration": "https://howlongtobeat.com/game/38000"
     },
-    "description": "Пилот Джек Купер и титан BT проходят кампанию с бегом по стенам и боями на мехах."
+    "description": "Пилот Джек Купер учится работать с титаном BT. В кампании бег по стенам и прыжки чередуются с боями, в которых игрок управляет мехом."
   },
   {
     "id": "dishonored-2",
@@ -1065,13 +1065,13 @@
       "explore",
       "story"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403640/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/403640/",
       "platform": "https://www.igdb.com/search?type=1&q=Dishonored%202",
       "duration": "https://howlongtobeat.com/game/26731"
     },
-    "description": "Выбери Эмили или Корво и пробирайся через Карнаку, используя маршруты, гаджеты и способности."
+    "description": "Эмили или Корво отправляются в портовую Карнаку. До цели можно добраться по крышам, пробраться через служебный вход или воспользоваться сверхъестественными способностями."
   },
   {
     "id": "prey",
@@ -1091,13 +1091,13 @@
       "explore",
       "tactics"
     ],
-    "cover": 2,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480490/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/480490/",
       "platform": "https://www.igdb.com/search?type=1&q=Prey%20%282017%29",
       "duration": "https://howlongtobeat.com/game/44590"
     },
-    "description": "Исследуй станцию «Талос-1» и находи разные способы пройти отсеки, захваченные тифонами."
+    "description": "На станции «Талос-1» инопланетные существа умеют маскироваться под обычные предметы. Закрытую дверь можно взломать, обойти через вентиляцию или открыть с помощью найденного кода."
   },
   {
     "id": "control",
@@ -1118,13 +1118,13 @@
       "explore",
       "fast"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/870780/",
       "platform": "https://www.igdb.com/search?type=1&q=Control",
       "duration": "https://howlongtobeat.com/game/57507"
     },
-    "description": "Джесси исследует меняющееся здание Федерального бюро контроля и осваивает телекинез."
+    "description": "Джесси приходит в Федеральное бюро контроля в поисках брата. В Старейшем доме комнаты меняются, а в бою можно швырять мебель и обломки стен телекинезом."
   },
   {
     "id": "alan-wake-2",
@@ -1144,13 +1144,13 @@
       "story",
       "explore"
     ],
-    "cover": 5,
+    "cover": "https://www.alanwake.com/wp-content/uploads/2023/05/aw2-standard.png",
     "sources": {
       "game": "https://www.alanwake.com/",
       "platform": "https://www.igdb.com/search?type=1&q=Alan%20Wake%202",
       "duration": "https://howlongtobeat.com/game/101237"
     },
-    "description": "Писатель и агент ФБР расследуют связанные с исчезновениями события по разные стороны вымысла."
+    "description": "Агент ФБР Сага Андерсон расследует убийства, пока писатель Алан Уэйк пытается выбраться из Тёмной обители. У Саги есть доска улик, у Алана — возможность менять сцены текстом."
   },
   {
     "id": "cyberpunk-2077",
@@ -1171,13 +1171,13 @@
       "explore",
       "fast"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1091500/",
       "platform": "https://www.igdb.com/search?type=1&q=Cyberpunk%202077",
       "duration": "https://howlongtobeat.com/game/2127"
     },
-    "description": "Наёмник Ви ищет способ выжить в Найт-Сити, выбирая задания, импланты и стиль боя."
+    "description": "Наёмник Ви ищет способ выжить после неудачного задания в Найт-Сити. Часть поручений можно выполнить тихо, с помощью взлома или в открытом бою."
   },
   {
     "id": "witcher-3",
@@ -1198,13 +1198,13 @@
       "story",
       "explore"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/292030/",
       "platform": "https://www.igdb.com/search?type=1&q=The%20Witcher%203%3A%20Wild%20Hunt",
       "duration": "https://howlongtobeat.com/game/10270"
     },
-    "description": "Геральт разыскивает Цири, заключает контракты на чудовищ и принимает решения в местных конфликтах."
+    "description": "Геральт разыскивает Цири, а по дороге берётся за контракты на чудовищ. Перед охотой можно собрать улики и подготовить масла, зелья и нужные знаки."
   },
   {
     "id": "baldurs-gate-3",
@@ -1225,13 +1225,13 @@
       "tactics",
       "explore"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1086940/",
       "platform": "https://www.igdb.com/search?type=1&q=Baldur%E2%80%99s%20Gate%203",
       "duration": "https://howlongtobeat.com/game/68033"
     },
-    "description": "Собери отряд, исследуй Фаэрун и решай ситуации диалогами, заклинаниями или пошаговым боем."
+    "description": "Герои ищут способ избавиться от паразита. Правила D&D действуют и в бою, и в разговорах: исход зависит от навыков, бросков кубика и решений группы."
   },
   {
     "id": "divinity-2",
@@ -1252,13 +1252,13 @@
       "story",
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/435150/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/435150/",
       "platform": "https://www.igdb.com/search?type=1&q=Divinity%3A%20Original%20Sin%202",
       "duration": "https://howlongtobeat.com/game/39525"
     },
-    "description": "Герои с запретной магией выбираются из плена и используют стихии и окружение в пошаговых боях."
+    "description": "Изгнанники с запретной магией пытаются выбраться из плена. В пошаговом бою вода проводит электричество, масло горит, а высота даёт преимущество стрелкам."
   },
   {
     "id": "persona-5",
@@ -1278,13 +1278,13 @@
       "story",
       "tactics"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1687950/",
       "platform": "https://www.igdb.com/search?type=1&q=Persona%205%20Royal",
       "duration": "https://howlongtobeat.com/game/66630"
     },
-    "description": "Днём герой учится и строит отношения, а после уроков команда меняет сердца людей в тайных дворцах."
+    "description": "Днём герой учится и знакомится с жителями Токио. После уроков команда отправляется во дворцы, где сюжетные конфликты превращаются в подземелья и пошаговые бои."
   },
   {
     "id": "persona-4",
@@ -1304,13 +1304,13 @@
       "story",
       "tactics"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1113000/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1113000/",
       "platform": "https://www.igdb.com/search?type=1&q=Persona%204%20Golden",
       "duration": "https://howlongtobeat.com/game/6974"
     },
-    "description": "Школьники расследуют происшествия в Инабе и исследуют мир по другую сторону экрана телевизора."
+    "description": "В небольшом городе Инаба происходят убийства, связанные с ночным телешоу. Школьники ищут улики в обычном мире и попадают через телевизор в подземелья."
   },
   {
     "id": "persona-3",
@@ -1329,13 +1329,13 @@
       "story",
       "tactics"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/2161700/",
       "platform": "https://www.igdb.com/search?type=1&q=Persona%203%20Reload",
       "duration": "https://howlongtobeat.com/game/129805"
     },
-    "description": "Днём развивай связи со школьными друзьями, ночью исследуй башню Тартар и сражайся с Тенями."
+    "description": "Днём герой ходит в школу, ночью команда исследует Тартар. Отношения с другими персонажами влияют на то, каких союзников можно создать для пошаговых боёв."
   },
   {
     "id": "final-fantasy-vii",
@@ -1356,14 +1356,14 @@
       "fast",
       "tactics"
     ],
-    "cover": 5,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1462040/",
       "platform": "https://www.xbox.com/en-US/games/store/final-fantasy-vii-remake-intergrade/9nrqvq7zrm7z",
       "duration": "https://howlongtobeat.com/game/57686",
       "durationExtra": "https://howlongtobeat.com/game/93443"
     },
-    "description": "Клауд присоединяется к сопротивлению в Мидгаре, сочетая атаки в реальном времени и команды отряду."
+    "description": "Клауд нанимается к группе сопротивления в Мидгаре. Атаки идут в реальном времени, а накопленные заряды можно потратить на заклинания и команды другим героям."
   },
   {
     "id": "final-fantasy-x",
@@ -1383,13 +1383,13 @@
       "story",
       "tactics"
     ],
-    "cover": 4,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359870/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/359870/",
       "platform": "https://www.igdb.com/search?type=1&q=Final%20Fantasy%20X%20HD",
       "duration": "https://howlongtobeat.com/game/3525"
     },
-    "description": "Тидус сопровождает Юну по Спире и меняет состав команды прямо в пошаговых сражениях."
+    "description": "Тидус сопровождает Юну в паломничестве по Спире. Порядок действий виден заранее, а членов отряда можно менять прямо во время пошагового боя."
   },
   {
     "id": "octopath-2",
@@ -1410,13 +1410,13 @@
       "tactics",
       "explore"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1971650/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1971650/",
       "platform": "https://www.igdb.com/search?type=1&q=Octopath%20Traveler%20II",
       "duration": "https://howlongtobeat.com/game/113582"
     },
-    "description": "Пройди восемь личных историй и накапливай очки усиления, чтобы пробивать защиту противников."
+    "description": "В игре восемь героев с отдельными историями. В сражении уязвимости противника помогают пробить защиту и выбрать удачный момент для усиленной атаки."
   },
   {
     "id": "sea-of-stars",
@@ -1436,13 +1436,13 @@
       "story",
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1244090/",
       "platform": "https://www.igdb.com/search?type=1&q=Sea%20of%20Stars",
       "duration": "https://howlongtobeat.com/game/76454"
     },
-    "description": "Два Воина Солнцестояния путешествуют по островам, используя магию светил и своевременные нажатия."
+    "description": "Двое Воинов Солнцестояния отправляются в путь по островам. В пошаговом бою своевременное нажатие усиливает удар, а порядок действий помогает сорвать заклинание противника."
   },
   {
     "id": "chained-echoes",
@@ -1462,13 +1462,13 @@
       "story",
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1229240/",
       "platform": "https://www.igdb.com/search?type=1&q=Chained%20Echoes",
       "duration": "https://howlongtobeat.com/game/82601"
     },
-    "description": "Путешествуй по континенту Валандис и держи темп пошаговых боёв в пределах шкалы перегрева."
+    "description": "Герои путешествуют по Валандису пешком и на боевых машинах. Слишком много сильных действий перегревают команду, поэтому атаковать приходится в переменном темпе."
   },
   {
     "id": "zelda-botw",
@@ -1486,13 +1486,13 @@
       "explore",
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://assets.nintendo.com/image/upload/c_fill,w_640/q_auto/f_auto/store/software/switch/70010000000025/7137262b5a64d921e193653f8aa0b722925abc5680380ca0e18a5cfd91697f58",
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=The%20Legend%20of%20Zelda%3A%20Breath%20of%20the%20Wild",
       "duration": "https://howlongtobeat.com/game/38019"
     },
-    "description": "Линк исследует Хайрул, экспериментирует с физикой и восстанавливает воспоминания."
+    "description": "Линк просыпается после долгого сна и отправляется исследовать Хайрул. До большинства мест можно добраться разными путями, а задачи в святилищах построены на физике предметов."
   },
   {
     "id": "zelda-totk",
@@ -1510,13 +1510,13 @@
       "explore",
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://assets.nintendo.com/image/upload/c_fill,w_640/q_auto/f_auto/store/software/switch/70010000063714/fb30eab428df3fc993b41c76e20f72e4d76d49734d17d31996b5ab61c414b117",
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=The%20Legend%20of%20Zelda%3A%20Tears%20of%20the%20Kingdom",
       "duration": "https://howlongtobeat.com/game/72589"
     },
-    "description": "Путешествуй между небом, поверхностью и подземельями Хайрула, собирая инструменты из найденных предметов."
+    "description": "Над Хайрулом появились парящие острова, а под ним — сеть подземелий. Линк может склеивать детали, собирать транспорт и прикреплять найденные предметы к оружию."
   },
   {
     "id": "xenoblade-3",
@@ -1534,13 +1534,13 @@
       "explore",
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://assets.nintendo.com/image/upload/c_fill,w_640/q_auto/f_auto/store/software/switch/70010000053336/e933b48650b33b355e9cf2583da5c94b77180e40fb02d050041083dd62f4df39",
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=Xenoblade%20Chronicles%203",
       "duration": "https://howlongtobeat.com/game/103825"
     },
-    "description": "Отряд из двух враждующих народов путешествует по Айониосу и осваивает совместные боевые классы."
+    "description": "Шестеро бойцов из противоборствующих стран пытаются разобраться, почему длится война. Герои свободно меняют боевые классы и могут объединяться во время сражений."
   },
   {
     "id": "fire-emblem-3h",
@@ -1558,13 +1558,13 @@
       "story",
       "tactics"
     ],
-    "cover": 5,
+    "cover": "https://assets.nintendo.com/image/upload/c_fill,w_640/q_auto/f_auto/store/software/switch/70010000007606/c499fdc86779ca95e61daed1f94288a245d196360d278138e56d44097d1a3878",
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/fire-emblem-three-houses-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=Fire%20Emblem%3A%20Three%20Houses",
       "duration": "https://howlongtobeat.com/game/46453"
     },
-    "description": "Возглавь один из домов академии, подготовь учеников и командуй ими на клетчатых полях боя."
+    "description": "Преподаватель академии выбирает один из трёх домов. Между пошаговыми сражениями он обучает студентов и решает, кто какую роль займёт в отряде."
   },
   {
     "id": "pokemon-arceus",
@@ -1582,13 +1582,13 @@
       "explore",
       "tactics"
     ],
-    "cover": 0,
+    "cover": "https://assets.nintendo.com/image/upload/c_fill,w_640/q_auto/f_auto/store/software/switch/70010000039945/dcb496d7cf954c7eb51ab2e5d0c27918fb7f055e50f4e902135bd4a70a44b491",
     "sources": {
       "game": "https://www.nintendo.com/us/store/products/pokemon-legends-arceus-switch/",
       "platform": "https://www.igdb.com/search?type=1&q=Pok%C3%A9mon%20Legends%3A%20Arceus",
       "duration": "https://howlongtobeat.com/game/89107"
     },
-    "description": "Наблюдай за покемонами региона Хисуи, лови их и заполняй первый местный Покедекс."
+    "description": "В Хисуи ещё только собирают первый Покедекс. Некоторых покемонов можно поймать броском из укрытия, за другими нужно сначала понаблюдать или вступить в бой."
   },
   {
     "id": "astro-bot",
@@ -1606,13 +1606,13 @@
       "cozy",
       "explore"
     ],
-    "cover": 2,
+    "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
     "sources": {
       "game": "https://www.playstation.com/en-us/games/astro-bot/",
       "platform": "https://www.igdb.com/search?type=1&q=Astro%20Bot",
       "duration": "https://howlongtobeat.com/game/151301"
     },
-    "description": "Ищи потерявшихся ботов в небольших мирах, осваивая специальные способности робота."
+    "description": "Астро ищет друзей, потерявшихся на разных планетах. На отдельных уровнях меняется способность героя: например, он надувается как шар или цепляется за стены."
   },
   {
     "id": "ratchet",
@@ -1631,13 +1631,13 @@
       "fast",
       "story"
     ],
-    "cover": 2,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1895880/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1895880/",
       "platform": "https://www.igdb.com/search?type=1&q=Ratchet%20%26%20Clank%3A%20Rift%20Apart",
       "duration": "https://howlongtobeat.com/game/79776"
     },
-    "description": "Рэтчет и Ривет перемещаются между измерениями, используя фантастическое оружие и порталы."
+    "description": "Рэтчет и Ривет пытаются остановить разрушение нескольких измерений. Порталы переносят героев между участками уровня, а у оружия разные эффекты, от взрывов до заморозки."
   },
   {
     "id": "forza-horizon-5",
@@ -1656,13 +1656,13 @@
       "fast",
       "explore"
     ],
-    "cover": 0,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/1551360/",
       "platform": "https://www.igdb.com/search?type=1&q=Forza%20Horizon%205",
       "duration": "https://howlongtobeat.com/game/93948"
     },
-    "description": "Участвуй в разных гоночных дисциплинах на дорогах и пересечённой местности Мексики."
+    "description": "В открытом мире Мексики проходят кольцевые гонки, ралли и заезды по пересечённой местности. Между соревнованиями можно искать машины и просто ездить по карте."
   },
   {
     "id": "art-of-rally",
@@ -1682,12 +1682,12 @@
       "fast",
       "cozy"
     ],
-    "cover": 3,
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550320/header.jpg",
     "sources": {
       "game": "https://store.steampowered.com/app/550320/",
       "platform": "https://www.igdb.com/search?type=1&q=art%20of%20rally",
       "duration": "https://howlongtobeat.com/game/83381"
     },
-    "description": "Веди раллийные машины разных эпох по стилизованным трассам с видом сверху."
+    "description": "Ралли показано сверху, поэтому поворот виден заранее. Машины разных эпох отличаются по управлению, а трассы проходят по гравию, асфальту и снегу."
   }
 ]

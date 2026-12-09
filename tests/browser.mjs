@@ -41,6 +41,11 @@ const server = createServer(async (req, res) => {
   }
   try {
     let source = await readFile(file);
+    if (mode === "cover-error" && relative === "data/games.json") {
+      const records = JSON.parse(source);
+      records[0].cover = "https://example.invalid/gamepick-cover-test.jpg";
+      source = JSON.stringify(records);
+    }
     if (mode === "tracking" && relative === "js/config.mjs") {
       source = 'export const config = { metrikaId: 12345, webvisor: true };';
     }
@@ -76,6 +81,10 @@ browser.stdio[4].on("data", data => {
     } else {
       if (packet.method === "Runtime.exceptionThrown") errors.push(packet.params.exceptionDetails);
       if (packet.method === "Fetch.requestPaused") {
+        if (packet.params.request.url === "https://example.invalid/gamepick-cover-test.jpg") {
+          void send("Fetch.failRequest", { requestId: packet.params.requestId, errorReason: "Failed" });
+          continue;
+        }
         testTraffic.push(packet.params.request.url);
         void send("Fetch.fulfillRequest", {
           requestId: packet.params.requestId, responseCode: 200,
@@ -155,12 +164,15 @@ try {
   ({ sessionId: session } = await send("Target.attachToTarget", { targetId: target.targetId, flatten: true }, false));
   await send("Page.enable");
   await send("Runtime.enable");
-  await send("Fetch.enable", { patterns: [{ urlPattern: "https://mc.yandex.ru/metrika/*" }] });
+  await send("Fetch.enable", { patterns: [{ urlPattern: "https://mc.yandex.ru/metrika/*" }, { urlPattern: "https://example.invalid/gamepick-cover-test.jpg" }] });
   await send("Emulation.setDeviceMetricsOverride", { width: 1440, height: 1000, deviceScaleFactor: 1, mobile: false });
 
   await navigate("GamePick/");
   await until("document.querySelectorAll('.featured .card').length === 3");
   assert.equal(await js("document.querySelectorAll('script[src*=yandex]').length"), 0);
+  if (process.env.GAMEPICK_EVIDENCE) {
+    await until("[...document.querySelectorAll('.featured img, .hero-image')].every(image => image.complete && image.naturalWidth > 0)");
+  }
   await screenshot("desktop");
   await click('[data-action="start"]');
   await until("location.hash === '#/pick/1'");
@@ -191,7 +203,7 @@ try {
   await key("Escape", "Escape", 27);
   await until("!document.querySelector('#game-dialog').open && document.activeElement.dataset.action === 'details'");
   await click('[data-action="save"][data-source="results"]');
-  assert.match(await js("document.querySelector('#toast').textContent"), /добавлена/);
+  assert.match(await js("document.querySelector('#toast').textContent"), /Добавлено/);
   await click('a[href="#/collection"]');
   await until("document.querySelectorAll('main .card').length === 1 && location.hash === '#/collection'");
   await send("Page.reload");
@@ -265,12 +277,23 @@ try {
     await navigate(`GamePick/?viewport=${width}`);
     await until("document.querySelectorAll('.featured .card').length === 3");
     assert.equal(await js("document.documentElement.scrollWidth <= innerWidth"), true);
-    if (width === 390) await screenshot("mobile");
+    if (width === 390 && process.env.GAMEPICK_EVIDENCE) {
+      await until("[...document.querySelectorAll('.featured img, .hero-image')].every(image => image.complete && image.naturalWidth > 0)");
+      await screenshot("mobile");
+    }
     await click('[data-action="start"]');
     await until("document.querySelector('#quiz-form')");
     assert.equal(await js("document.documentElement.scrollWidth <= innerWidth"), true);
   }
   console.log("OK · контроль ширины главной и опроса на 320, 390, 768 px");
+
+  await navigate("cover-error/");
+  await until("document.querySelector('.featured .game-art img')?.hidden === true");
+  assert.equal(await js("document.querySelector('.featured .cover-fallback').textContent.trim()"), "Stardew Valley");
+  await click('[data-id="stardew-valley"][data-action="details"]');
+  await until("document.querySelector('#game-dialog').open && document.querySelector('#game-dialog .game-art img').hidden === true");
+  await key("Escape", "Escape", 27);
+  console.log("OK · резервный вид и доступ к подробностям при ошибке загрузки обложки");
 
   await navigate("tracking/?mode=decline");
   await until("document.querySelector('#privacy-dialog').open");
