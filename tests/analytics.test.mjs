@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 const consentKey = "gamepick.analytics-consent.v2";
-const tagURL = "https://mc.yandex.ru/metrika/tag.js?id=114979386";
+const tagURL = "https://mc.yandex.com/metrika/tag.js?id=114979386";
 let scenario = 0;
 
 const required = [
@@ -18,14 +18,18 @@ function storage() {
   };
 }
 
-async function setup({ campaign = "gamepick_qa", localStorage = storage(), sessionStorage = storage() } = {}) {
-  const query = `?utm_source=itmo&utm_medium=study&utm_campaign=${campaign}`;
+async function setup({ campaign = "gamepick_qa", localStorage = storage(), sessionStorage = storage(), debug = false } = {}) {
+  const query = `?utm_source=itmo&utm_medium=study&utm_campaign=${campaign}${debug ? "&_ym_debug=2" : ""}`;
   const location = { href: `https://example.test/GamePick/${query}`, search: query, reloads: 0 };
   location.reload = () => { location.reloads++; };
   const tags = [];
   const window = Object.assign(new EventTarget(), { localStorage, sessionStorage });
   const document = {
-    createElement: () => new EventTarget(),
+    createElement: () => {
+      const tag = new EventTarget();
+      tag.remove = () => { tag.removed = true; };
+      return tag;
+    },
     head: { append: script => tags.push(script) },
     referrer: "https://example.test/"
   };
@@ -36,8 +40,9 @@ async function setup({ campaign = "gamepick_qa", localStorage = storage(), sessi
     analytics, tags, calls, window, location,
     load: () => {
       window.ym = (...call) => calls.push(call);
-      tags[0].dispatchEvent(new Event("load"));
-    }
+      tags.at(-1).dispatchEvent(new Event("load"));
+    },
+    fail: () => tags.at(-1).dispatchEvent(new Event("error"))
   };
 }
 
@@ -143,4 +148,64 @@ test("смена UTM-кампании не переносит этапы меж�
   study.analytics.track("quiz_start");
   assert.equal(study.calls[0][2].params.gamepick_cohort, "study");
   assert.deepEqual(study.calls.slice(1).map(call => call[2]), ["landing_open", "quiz_start"]);
+});
+
+test("после обрыва тег повторно запрашивается с того же URL и передаёт очередь один раз", async t => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const messages = [];
+  t.mock.method(console, "info", (message, details) => messages.push([message, details]));
+  const { analytics, tags, calls, fail, load } = await setup({ debug: true });
+  analytics.setConsent(true);
+  analytics.track("landing_open");
+  fail();
+  assert.equal(tags[0].removed, true);
+  analytics.track("landing_open");
+  analytics.track("quiz_start");
+  analytics.startAnalytics();
+  t.mock.timers.tick(999);
+  assert.equal(tags.length, 1);
+  t.mock.timers.tick(1);
+  assert.deepEqual(tags.map(tag => tag.src), [tagURL, tagURL]);
+  tags[0].dispatchEvent(new Event("load"));
+  assert.deepEqual(calls, []);
+  load();
+  analytics.startAnalytics();
+  assert.deepEqual(calls.map(call => call[1]), ["init", "reachGoal", "reachGoal"]);
+  assert.deepEqual(calls.slice(1).map(call => call[2]), ["landing_open", "quiz_start"]);
+  assert.ok(messages.some(([message]) => message.includes("Запланирован повтор")));
+  assert.ok(messages.some(([message]) => message.includes("Библиотека загружена")));
+  assert.ok(messages.some(([message, details]) => message.includes("API браузера") && details.event === "quiz_start"));
+});
+
+test("два сбоя завершают загрузку и не включают другой домен", async t => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const { analytics, tags, calls, fail, load } = await setup();
+  analytics.setConsent(true);
+  analytics.track("landing_open");
+  fail();
+  t.mock.timers.tick(1000);
+  fail();
+  t.mock.timers.tick(10_000);
+  analytics.startAnalytics();
+  analytics.track("quiz_start");
+  load();
+  assert.deepEqual(tags.map(tag => tag.src), [tagURL, tagURL]);
+  assert.ok(tags.every(tag => tag.removed));
+  assert.deepEqual(calls, []);
+});
+
+test("отзыв во время паузы отменяет повтор и удаляет очередь", async t => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const { analytics, tags, calls, fail, load } = await setup();
+  analytics.setConsent(true);
+  analytics.track("landing_open");
+  fail();
+  analytics.setConsent(false);
+  t.mock.timers.tick(1000);
+  assert.equal(tags.length, 1);
+  assert.deepEqual(calls, []);
+  analytics.setConsent(true);
+  load();
+  assert.equal(tags.length, 2);
+  assert.deepEqual(calls.map(call => call[1]), ["init"]);
 });

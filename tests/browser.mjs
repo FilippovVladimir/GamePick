@@ -21,6 +21,8 @@ browser.stderr.resume();
 const types = { ".html": "text/html", ".css": "text/css", ".mjs": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml", ".jpg": "image/jpeg" };
 let failCatalog = true;
 const testTraffic = [];
+const simulatedMetrikaErrors = [];
+const metrikaLogs = [];
 const analyticsShim = `
   const queue = window.ym?.a || [];
   window.ym = (...call) => {
@@ -80,12 +82,21 @@ browser.stdio[4].on("data", data => {
       else current.resolve(packet.result);
     } else {
       if (packet.method === "Runtime.exceptionThrown") errors.push(packet.params.exceptionDetails);
+      if (packet.method === "Runtime.consoleAPICalled") {
+        const firstArgument = packet.params.args[0]?.value;
+        if (typeof firstArgument === "string" && firstArgument.startsWith("[GamePick · Метрика]")) metrikaLogs.push(firstArgument);
+      }
       if (packet.method === "Fetch.requestPaused") {
         if (packet.params.request.url === "https://example.invalid/gamepick-cover-test.jpg") {
           void send("Fetch.failRequest", { requestId: packet.params.requestId, errorReason: "Failed" });
           continue;
         }
         testTraffic.push(packet.params.request.url);
+        const errorReason = simulatedMetrikaErrors.shift();
+        if (errorReason) {
+          void send("Fetch.failRequest", { requestId: packet.params.requestId, errorReason });
+          continue;
+        }
         void send("Fetch.fulfillRequest", {
           requestId: packet.params.requestId, responseCode: 200,
           responseHeaders: [{ name: "Content-Type", value: "text/javascript" }],
@@ -164,7 +175,7 @@ try {
   ({ sessionId: session } = await send("Target.attachToTarget", { targetId: target.targetId, flatten: true }, false));
   await send("Page.enable");
   await send("Runtime.enable");
-  await send("Fetch.enable", { patterns: [{ urlPattern: "https://mc.yandex.ru/metrika/*" }, { urlPattern: "https://example.invalid/gamepick-cover-test.jpg" }] });
+  await send("Fetch.enable", { patterns: [{ urlPattern: "https://mc.yandex.ru/metrika/*" }, { urlPattern: "https://mc.yandex.com/metrika/*" }, { urlPattern: "https://example.invalid/gamepick-cover-test.jpg" }] });
   await send("Emulation.setDeviceMetricsOverride", { width: 1440, height: 1000, deviceScaleFactor: 1, mobile: false });
 
   await navigate("GamePick/");
@@ -317,7 +328,7 @@ try {
 
   const qaQuery = "utm_source=gamepick&utm_medium=technical&utm_campaign=gamepick_qa&_ym_debug=2";
   const studyQuery = "utm_source=itmo&utm_medium=study&utm_campaign=gamepick_ux";
-  const tagURL = "https://mc.yandex.ru/metrika/tag.js?id=114979386";
+  const tagURL = "https://mc.yandex.com/metrika/tag.js?id=114979386";
   await navigate(`tracking/?${qaQuery}`);
   await until("document.querySelector('#privacy-dialog').open");
   assert.equal(testTraffic.length, 0);
@@ -376,6 +387,7 @@ try {
   assert.deepEqual(testTraffic, [tagURL]);
 
   // Обе кампании проверяются на локальном получателе. Журнал первой вкладки сохраняется.
+  const beforeStudyLogs = metrikaLogs.length;
   await js('localStorage.removeItem("gamepick.collection.v1")');
   await navigate(`tracking/?${studyQuery}`);
   await until("document.querySelectorAll('.featured .card').length === 3 && window.__metrika?.length >= 2");
@@ -394,6 +406,7 @@ try {
   assert.equal(direct.at(-1)[2], "game_saved");
   assert.equal(direct.at(-1)[3].source, "card");
   assert.ok(!direct.some(call => call[2] === "game_open"));
+  assert.equal(metrikaLogs.length, beforeStudyLogs);
   const requests = testTraffic.length;
   await click('[data-action="privacy"]');
   await click('[data-action="decline"]');
@@ -404,8 +417,39 @@ try {
   await click('[data-action="start"]');
   await until("document.querySelector('#quiz-form')");
   assert.equal(testTraffic.length, requests);
-  assert.deepEqual(errors, []);
   console.log("OK · 9 целей, порядок и параметры (elapsed_seconds = 13), защита от дублей, QA/UX и отзыв согласия");
+
+  await navigate(`tracking/?${qaQuery}&case=retry`);
+  await until("document.querySelectorAll('.featured .card').length === 3");
+  const retryStart = testTraffic.length;
+  const retryLogStart = metrikaLogs.length;
+  simulatedMetrikaErrors.push("ConnectionClosed");
+  await click('[data-action="privacy"]');
+  await click('[data-action="allow"]');
+  await click('[data-action="start"]');
+  await pick(0, []);
+  await until("window.__metrika?.length >= 4");
+  assert.deepEqual(testTraffic.slice(retryStart), [tagURL, tagURL]);
+  assert.equal(await js("document.querySelectorAll('script[src*=yandex]').length"), 1);
+  assert.equal(await js("window.__metrika.filter(call => call[1] === 'init').length"), 1);
+  assert.deepEqual(await js("window.__metrika.filter(call => call[1] === 'reachGoal').map(call=>call[2])"),
+    ["landing_open", "quiz_start", "platform_selected"]);
+  assert.ok(metrikaLogs.slice(retryLogStart).some(message => message.includes("Запланирован повтор")));
+  assert.ok(metrikaLogs.slice(retryLogStart).some(message => message.includes("Счётчик инициализирован")));
+
+  const blockedStart = testTraffic.length;
+  simulatedMetrikaErrors.push("BlockedByClient", "BlockedByClient");
+  await navigate(`tracking/?${qaQuery}&case=blocked`);
+  await until("document.querySelectorAll('.featured .card').length === 3");
+  await sleep(2350);
+  assert.deepEqual(testTraffic.slice(blockedStart), [tagURL, tagURL]);
+  assert.equal(await js("Boolean(window.__metrika)"), false);
+  await click('[data-action="start"]');
+  await until("document.querySelector('#quiz-form')");
+  assert.deepEqual(testTraffic.slice(blockedStart), [tagURL, tagURL]);
+  assert.deepEqual(errors, []);
+  console.log("OK · повтор после обрыва, сохранение очереди, диагностические сообщения и соблюдение блокировки");
+
 
 } finally {
   try { await send("Browser.close", {}, false); } catch { browser.kill(); }
