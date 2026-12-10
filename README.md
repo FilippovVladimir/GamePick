@@ -19,7 +19,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
 ## Тестирование
 
 ```bash
-node --test tests/catalog.test.mjs
+node --test tests/*.test.mjs
 node tests/browser.mjs
 ```
 

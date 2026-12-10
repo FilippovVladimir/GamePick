@@ -315,23 +315,39 @@ try {
   await key("Escape", "Escape", 27);
   console.log("OK · резервный вид и доступ к подробностям при ошибке загрузки обложки");
 
-  await navigate("tracking/?mode=decline");
+  const qaQuery = "utm_source=gamepick&utm_medium=technical&utm_campaign=gamepick_qa&_ym_debug=2";
+  const studyQuery = "utm_source=itmo&utm_medium=study&utm_campaign=gamepick_ux";
+  const tagURL = "https://mc.yandex.ru/metrika/tag.js?id=114979386";
+  await navigate(`tracking/?${qaQuery}`);
   await until("document.querySelector('#privacy-dialog').open");
-  await click('[data-action="decline"]');
   assert.equal(testTraffic.length, 0);
+  assert.equal(await js("Boolean(document.querySelector('noscript [src*=yandex], script[src*=yandex]'))"), false);
+  await click('[data-action="decline"]');
+  const firstPage = await js("performance.timeOrigin");
+  await send("Page.reload");
+  await until(`performance.timeOrigin !== ${firstPage} && document.querySelectorAll('.featured .card').length === 3 && !document.querySelector('#privacy-dialog').open`);
+  assert.equal(testTraffic.length, 0);
+
   await click('[data-action="privacy"]');
   await click('[data-action="allow"]');
   await until("window.__metrika?.length >= 2");
-  assert.deepEqual(testTraffic, ["https://mc.yandex.ru/metrika/tag.js?id=114979417"]);
+  assert.deepEqual(testTraffic, [tagURL]);
   const init = await js("window.__metrika.find(call => call[1] === 'init')");
-  assert.deepEqual(init.slice(0, 2), [114979417, "init"]);
+  assert.deepEqual(init.slice(0, 2), [114979386, "init"]);
   assert.equal(init[2].webvisor, true);
   assert.equal(init[2].ssr, true);
-  await js("localStorage.removeItem('gamepick.draft.v1'); localStorage.removeItem('gamepick.collection.v1')");
-  await navigate("tracking/?mode=allow");
-  await until("document.querySelectorAll('.featured .card').length === 3 && Array.isArray(window.__metrika)");
-  const before = await js("window.__metrika.filter(call => call[1] === 'reachGoal')");
-  assert.deepEqual(before, []);
+  assert.equal(init[2].clickmap, true);
+  assert.equal(init[2].trackLinks, true);
+  assert.equal(init[2].referrer, await js("document.referrer"));
+  assert.equal(new URL(init[2].url).searchParams.get("utm_campaign"), "gamepick_qa");
+  assert.equal(new URL(init[2].url).searchParams.get("_ym_debug"), "2");
+  assert.equal(init[2].params.gamepick_cohort, "qa");
+  await click('[data-action="privacy"]');
+  await click('[data-action="allow"]');
+  assert.equal(await js("window.__metrika.filter(call => call[1] === 'init').length"), 1);
+  assert.deepEqual(testTraffic, [tagURL]);
+
+  await js("localStorage.removeItem('gamepick.draft.v1'); localStorage.removeItem('gamepick.collection.v1'); window.__clock=Date.now(); Date.now=()=>window.__clock");
   await click('[data-action="start"]');
   await pick(0, ["pc"]);
   await until("location.hash === '#/pick/2'");
@@ -341,22 +357,32 @@ try {
   await pick(2, ["medium"]);
   await pick(3, ["explore"]);
   await until("document.querySelector('.card-reason')");
+  const expected = await js("({ count: document.querySelectorAll('.card').length, id: document.querySelector('[data-action=details]').dataset.id })");
   await click('[data-action="details"]');
+  await js("window.__clock += 12_600");
   await click('dialog [data-action="save"]');
   await click('dialog [data-action="save"]');
   await click('dialog [data-action="save"]');
   const sent = await js("window.__metrika.filter(call => call[1] === 'reachGoal')");
+  assert.ok(sent.every(call => call[0] === 114979386));
   assert.deepEqual(sent.map(call => call[2]), [
-    "quiz_start", "platform_selected", "genre_selected", "duration_selected", "preferences_completed",
-    "recommendations_view", "game_open", "game_saved"
+    "landing_open", "quiz_start", "platform_selected", "genre_selected", "duration_selected",
+    "preferences_completed", "recommendations_view", "game_open", "game_saved"
   ]);
-  assert.equal(sent.at(-1)[3].source, "detail");
-  assert.ok(Number.isInteger(sent.at(-1)[3].elapsed_seconds));
-  await key("Escape", "Escape", 27);
+  assert.deepEqual(sent[6][3], { result_count: expected.count });
+  assert.deepEqual(sent[7][3], { game_id: expected.id });
+  assert.deepEqual(sent[8][3], { game_id: expected.id, source: "detail", elapsed_seconds: 13 });
+  assert.equal(await js("new URLSearchParams(location.search).get('utm_campaign')"), "gamepick_qa");
+  assert.deepEqual(testTraffic, [tagURL]);
 
-  await js('sessionStorage.clear(); localStorage.removeItem("gamepick.collection.v1")');
-  await navigate("tracking/?mode=direct-save");
-  await until("document.querySelectorAll('.featured .card').length === 3 && Array.isArray(window.__metrika)");
+  // Обе кампании проверяются на локальном получателе. Журнал первой вкладки сохраняется.
+  await js('localStorage.removeItem("gamepick.collection.v1")');
+  await navigate(`tracking/?${studyQuery}`);
+  await until("document.querySelectorAll('.featured .card').length === 3 && window.__metrika?.length >= 2");
+  const studyInit = await js("window.__metrika.find(call => call[1] === 'init')");
+  assert.equal(new URL(studyInit[2].url).searchParams.get("utm_campaign"), "gamepick_ux");
+  assert.equal(studyInit[2].params.gamepick_cohort, "study");
+  assert.deepEqual(await js("window.__metrika.filter(call => call[1] === 'reachGoal').map(call=>call[2])"), ["landing_open"]);
   await click('[data-action="start"]');
   await pick(0, []);
   await pick(1, []);
@@ -365,18 +391,22 @@ try {
   await until("document.querySelector('.card-reason')");
   await click('[data-action="save"]');
   const direct = await js("window.__metrika.filter(call => call[1] === 'reachGoal')");
-  assert.equal(direct[0][2], "landing_open");
   assert.equal(direct.at(-1)[2], "game_saved");
   assert.equal(direct.at(-1)[3].source, "card");
   assert.ok(!direct.some(call => call[2] === "game_open"));
   const requests = testTraffic.length;
   await click('[data-action="privacy"]');
   await click('[data-action="decline"]');
-  await until("!document.querySelector('#privacy-dialog').open && JSON.parse(localStorage.getItem('gamepick.analytics-consent.v1')) === false");
-  await sleep(450);
+  await until("document.readyState === 'complete' && document.querySelector('.card-reason') && !document.querySelector('script[src*=yandex]') && JSON.parse(localStorage.getItem('gamepick.analytics-consent.v2')) === false");
+  assert.equal(testTraffic.length, requests);
+  await click('a[href="#/"]');
+  await until("document.querySelector('#main-title')");
+  await click('[data-action="start"]');
+  await until("document.querySelector('#quiz-form')");
   assert.equal(testTraffic.length, requests);
   assert.deepEqual(errors, []);
-  console.log("OK · 9 целей через тестовый получатель, порядок, отсутствие дублей, сохранение без деталей и отзыв согласия");
+  console.log("OK · 9 целей, порядок и параметры (elapsed_seconds = 13), защита от дублей, QA/UX и отзыв согласия");
+
 } finally {
   try { await send("Browser.close", {}, false); } catch { browser.kill(); }
   server.close();
